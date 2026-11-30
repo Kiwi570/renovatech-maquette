@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Renovatech",
+  "legalName": "Renovatech SPRL",
+  "description": "Entreprise générale en bâtiment : rénovation et extension, du gros œuvre au parachèvement, en mission complète ou partielle, avec l'architecte du client.",
+  "telephone": "+32 476 24 71 58",
+  "email": "info@renovatech.be",
+  "address": { "@type": "PostalAddress", "postalCode": "1200", "addressLocality": "Bruxelles", "addressCountry": "BE" },
+  "founder": { "@type": "Person", "name": "Quentin Royen", "jobTitle": "Gérant et fondateur" },
+  "sameAs": ["https://www.facebook.com/renovatech.be", "https://www.instagram.com/renovatech.be/", "https://www.linkedin.com/company/renovatech-be/"]
+}

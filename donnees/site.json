@@ -1,0 +1,21 @@
+{
+  "nom": "Renovatech",
+  "adresse": "https://renovatech-maquette.vercel.app",
+  "siteActuel": "www.renovatech.be",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "realisations", "savoir-faire", "entreprise", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "devis" },
+  "couleurs": { "fond": "#F3F0E8", "texte": "#1D2420", "voile": "#1F3A26", "theme": "#F3F0E8", "ouverture": "#F3F0E8", "menu": "#1F3A26" },
+  "formeVoile": "glisse",
+  "contact": { "telephone": "+32 476 24 71 58", "telephoneLien": "+32476247158", "whatsapp": "https://wa.me/32476247158", "email": "info@renovatech.be", "adresse": "1200 Bruxelles", "societe": "Renovatech SPRL" },
+  "reseaux": [
+    { "nom": "Facebook", "url": "https://www.facebook.com/renovatech.be" },
+    { "nom": "Instagram", "url": "https://www.instagram.com/renovatech.be/" },
+    { "nom": "LinkedIn", "url": "https://www.linkedin.com/company/renovatech-be/" }
+  ],
+  "rtbf": "https://www.rtbf.be/article/transformation-d-une-maison-mitoyenne-un-rez-de-chaussee-design-et-familial-11473960",
+  "polices": ["/assets/fonts/archivo.woff2"],
+  "imagePartage": "bois-solaire-1280.webp",
+  "curseur": false
+}

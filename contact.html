@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et demande de devis : Renovatech, Bruxelles</title>
+<meta name="description" content="Téléphone et WhatsApp, e-mail, et demande de devis en quatre étapes pour votre rénovation, extension ou nouvelle construction.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://renovatech-maquette.vercel.app/contact">
+<style>:root{--fond:#F3F0E8;--texte:#1D2420;--voile-fond:#1F3A26;--ouverture-fond:#F3F0E8;--menu-fond:#1F3A26}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F3F0E8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Renovatech">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et demande de devis : Renovatech, Bruxelles">
+<meta property="og:description" content="Téléphone et WhatsApp, e-mail, et demande de devis en quatre étapes pour votre rénovation, extension ou nouvelle construction.">
+<meta property="og:url" content="https://renovatech-maquette.vercel.app/contact">
+<meta property="og:image" content="https://renovatech-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contact Renovatech : rangée de maisons en briques">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","name":"Renovatech","legalName":"Renovatech SPRL","description":"Entreprise générale en bâtiment : rénovation et extension, du gros œuvre au parachèvement, en mission complète ou partielle, avec l'architecte du client.","telephone":"+32 476 24 71 58","email":"info@renovatech.be","address":{"@type":"PostalAddress","postalCode":"1200","addressLocality":"Bruxelles","addressCountry":"BE"},"founder":{"@type":"Person","name":"Quentin Royen","jobTitle":"Gérant et fondateur"},"sameAs":["https://www.facebook.com/renovatech.be","https://www.instagram.com/renovatech.be/","https://www.linkedin.com/company/renovatech-be/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><svg class="marque voile-marque" viewBox="-4 -4 368 762" aria-hidden="true" focusable="false"><path class="marque-maison marque-maison--1" d="M77 0 L155 173 L155 753 L0 466 L0 164 Z" fill="var(--pousse)" fill-opacity="0.16"/><path class="marque-maison marque-maison--2" d="M128 0 L230 168 L230 638 L26 466 L26 164 Z" fill="var(--pousse)" fill-opacity="0.34"/><path class="marque-maison marque-maison--3" d="M177 0 L300 173 L300 531 L53 466 L53 164 Z" fill="var(--pousse)" fill-opacity="0.6"/><path class="marque-maison marque-maison--4" d="M222 0 L360 158 L360 466 L80 466 L80 158 Z" fill="var(--pousse)" fill-opacity="1"/></svg><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-logo">
+    <svg class="marque ouverture-marque" viewBox="-4 -4 368 762" aria-hidden="true" focusable="false"><path class="marque-maison marque-maison--1" d="M77 0 L155 173 L155 753 L0 466 L0 164 Z" fill="var(--pousse)" fill-opacity="0.16"/><path class="marque-maison marque-maison--2" d="M128 0 L230 168 L230 638 L26 466 L26 164 Z" fill="var(--pousse)" fill-opacity="0.34"/><path class="marque-maison marque-maison--3" d="M177 0 L300 173 L300 531 L53 466 L53 164 Z" fill="var(--pousse)" fill-opacity="0.6"/><path class="marque-maison marque-maison--4" d="M222 0 L360 158 L360 466 L80 466 L80 158 Z" fill="var(--pousse)" fill-opacity="1"/></svg>
+    <svg class="ouverture-objet" viewBox="0 0 280 466" aria-hidden="true" focusable="false" data-ouverture-objet><path d="M142 0 L280 158 L280 466 L0 466 L0 158 Z" fill="currentColor"/></svg>
+  </div>
+  <p class="ouverture-nom"><span class="ouverture-renova">RENOVA</span><span class="ouverture-tech">TECH</span></p>
+  <p class="ouverture-ligne">Entreprise générale en bâtiment</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Renovatech, retour à l&#39;accueil">
+      <img src="/assets/images/logo-480.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="120px" alt="" width="480" height="198">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/entreprise" data-libelle="L&#39;entreprise">L&#39;entreprise</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:3"><a href="/entreprise" class="menu-lien" data-libelle="L&#39;entreprise">L&#39;entreprise</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton bouton--pousse" href="tel:+32476247158">Appeler +32 476 24 71 58</a> <a class="bouton bouton--contour" href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a></p>
+  <svg class="marque menu-marque" viewBox="-4 -4 368 762" aria-hidden="true" focusable="false"><path class="marque-maison marque-maison--1" d="M77 0 L155 173 L155 753 L0 466 L0 164 Z" fill="var(--pousse)" fill-opacity="0.16"/><path class="marque-maison marque-maison--2" d="M128 0 L230 168 L230 638 L26 466 L26 164 Z" fill="var(--pousse)" fill-opacity="0.34"/><path class="marque-maison marque-maison--3" d="M177 0 L300 173 L300 531 L53 466 L53 164 Z" fill="var(--pousse)" fill-opacity="0.6"/><path class="marque-maison marque-maison--4" d="M222 0 L360 158 L360 466 L80 466 L80 158 Z" fill="var(--pousse)" fill-opacity="1"/></svg>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-page ouv-contact" id="debut">
+  <div class="conteneur ouv-contact-grille">
+    <div>
+      <p class="surtitre ouv-entree">Contact</p>
+      <h1 class="titre " data-anime="lignes"><span class="t-fin">Parlons de</span> <span class="t-gras">votre projet</span></h1>
+      <p class="ouv-page-texte masque-ecran-bas" data-anime>Un appel ou un message WhatsApp suffit pour un premier échange. Pour un devis, décrivez votre projet en quatre étapes.</p>
+      <a class="numero" href="tel:+32476247158" data-effet="numero" data-info-cle aria-label="Appeler +32 476 24 71 58"><span>+32</span><span>476</span><span>24</span><span>71</span><span>58</span></a>
+      <p class="contact-liens ouv-entree">
+        <a class="bouton" href="#devis" data-action-principale>Décrire mon projet</a>
+        <a class="bouton bouton--contour" href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a>
+      </p>
+    </div>
+    <figure class="media contact-media" data-grok data-fx="parallaxe" data-fx-force="8" data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/contact-ouverture-mobile-640.webp 640w, /assets/images/grok/contact-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/grok/contact-ouverture-1280.webp" srcset="/assets/images/grok/contact-ouverture-640.webp 640w, /assets/images/grok/contact-ouverture-1280.webp 1280w, /assets/images/grok/contact-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 40vw" alt="Rangée de maisons de ville en briques rouges après la pluie" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="section fond-blanc devis-section" id="devis">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 class="titre " data-anime="lignes"><span class="t-fin">Demande</span> <span class="t-gras">de devis</span></h2>
+      <p data-anime>Quatre étapes : votre projet, les travaux, le lieu et le calendrier, vos coordonnées.</p>
+    </div>
+    <div class="devis-grille">
+      <form class="devis" data-formulaire data-devis action="#" novalidate data-anime>
+        <ol class="devis-progres" aria-label="Demande de devis">
+          <li><span>Votre projet</span></li><li><span>Les travaux</span></li><li><span>Lieu et calendrier</span></li><li><span>Vos coordonnées</span></li>
+        </ol>
+        <div class="devis-etapes">
+          <fieldset class="devis-etape actif">
+            <legend>Étape 1 sur 4 · Votre projet</legend>
+            <div class="champ" role="radiogroup" aria-label="Type de projet">
+              <span class="champ-titre">Type de projet</span>
+              <div class="choix-rangee">
+                <label class="pastille"><input type="radio" name="type" value="renovation" required checked><span>Rénovation</span></label><label class="pastille"><input type="radio" name="type" value="extension" required><span>Extension</span></label><label class="pastille"><input type="radio" name="type" value="construction" required><span>Nouvelle construction</span></label>
+                <label class="pastille"><input type="radio" name="type" value="autre" required><span>Autre</span></label>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="devis-etape">
+            <legend>Étape 2 sur 4 · Les travaux</legend>
+            <div class="champ">
+              <span class="champ-titre">Postes à nous confier</span>
+              <div class="choix-rangee">
+                <label class="pastille pastille--case"><input type="checkbox" name="complete" value="oui" checked><span>Mission complète : tous les postes</span></label>
+                <label class="pastille pastille--case"><input type="checkbox" name="poste" value="gros-oeuvre" checked><span>Gros œuvre</span></label><label class="pastille pastille--case"><input type="checkbox" name="poste" value="toiture" checked><span>Toiture</span></label><label class="pastille pastille--case"><input type="checkbox" name="poste" value="isolation" checked><span>Isolation</span></label><label class="pastille pastille--case"><input type="checkbox" name="poste" value="techniques" checked><span>Chauffage et sanitaires</span></label><label class="pastille pastille--case"><input type="checkbox" name="poste" value="parachevement" checked><span>Parachèvement</span></label>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="devis-etape">
+            <legend>Étape 3 sur 4 · Lieu et calendrier</legend>
+            <div class="champs-duo">
+              <div class="champ"><label for="d-commune">Commune du chantier</label><input id="d-commune" name="commune" autocomplete="address-level2" required></div>
+              <div class="champ"><label for="d-cp">Code postal <span class="facultatif">(facultatif)</span></label><input id="d-cp" name="cp" inputmode="numeric" autocomplete="postal-code"></div>
+            </div>
+            <div class="champ" role="radiogroup" aria-label="Avez-vous déjà un architecte ?">
+              <span class="champ-titre">Avez-vous déjà un architecte ?</span>
+              <div class="choix-rangee">
+                <label class="pastille"><input type="radio" name="architecte" value="oui" required><span>Oui</span></label>
+                <label class="pastille"><input type="radio" name="architecte" value="non" required><span>Pas encore</span></label>
+                <label class="pastille"><input type="radio" name="architecte" value="recherche" required><span>Je cherche</span></label>
+              </div>
+            </div>
+            <div class="champ"><label for="d-delai">Début des travaux souhaité <span class="facultatif">(facultatif)</span></label>
+              <select id="d-delai" name="delai"><option value="">Choisir</option><option value="d1">Dans les trois mois</option><option value="d2">Dans l&#39;année</option><option value="d3">Plus tard</option><option value="d4">Je ne sais pas encore</option></select></div>
+          </fieldset>
+          <fieldset class="devis-etape">
+            <legend>Étape 4 sur 4 · Vos coordonnées</legend>
+            <div class="champ"><label for="d-nom">Nom</label><input id="d-nom" name="nom" autocomplete="name" required></div>
+            <div class="champs-duo">
+              <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel" required></div>
+              <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+            </div>
+            <div class="champ"><label for="d-message">Votre projet en quelques mots <span class="facultatif">(facultatif)</span></label><textarea id="d-message" name="message" rows="4"></textarea></div>
+            <p class="mention-donnees">Vos coordonnées servent uniquement à répondre à votre demande de devis. <span class="a-completer">Politique de confidentialité : à compléter</span>.</p>
+            <button type="submit" class="bouton">Envoyer la demande</button>
+            <p data-message-envoi role="status" tabindex="-1" hidden></p>
+          </fieldset>
+        </div>
+        <div class="devis-nav">
+          <button type="button" class="bouton bouton--contour" data-devis-precedent>Étape précédente</button>
+          <button type="button" class="bouton" data-devis-suivant>Étape suivante</button>
+        </div>
+      </form>
+      <aside class="recap" data-grille="fil" data-recap data-vide="à préciser" aria-live="polite" data-fx="vitesse" data-fx-force="1">
+        <svg class="schema " viewBox="0 0 400 420" role="img" aria-label="Votre demande">
+  <path class="schema-sol" d="M10 392 H390" />
+  <g data-couche="gros-oeuvre" class="schema-couche"><path class="schema-plein" d="M70 392 V190 H330 V392 Z M96 392 V214 H304 V392 Z" fill-rule="evenodd"/><path class="schema-trait" d="M40 392 V408 H360 V392 M70 252 H96 M304 252 H330 M70 322 H96 M304 322 H330"/></g>
+  <g data-couche="toiture" class="schema-couche"><path class="schema-plein" d="M200 40 L360 190 L330 190 L200 70 L70 190 L40 190 Z"/><path class="schema-trait" d="M200 70 V190 M120 145 H280"/></g>
+  <g data-couche="isolation" class="schema-couche"><path class="schema-plein schema-plein--doux" d="M96 214 H110 V392 H96 Z M290 214 H304 V392 H290 Z M200 84 L290 168 L276 168 L200 98 L124 168 L110 168 Z"/></g>
+  <g data-couche="techniques" class="schema-couche"><path class="schema-trait schema-trait--fort" d="M128 376 C 150 362, 180 390, 200 376 S 250 362, 272 376 M128 366 C 150 352, 180 380, 200 366 S 250 352, 272 366 M262 300 V236 M262 300 H240 M150 300 V250"/><circle class="schema-plein" cx="262" cy="226" r="10"/></g>
+  <g data-couche="parachevement" class="schema-couche"><path class="schema-plein schema-plein--clair" d="M128 236 H178 V296 H128 Z M222 236 H272 V296 H222 Z M178 392 V320 H222 V392 Z"/></g>
+</svg>
+        <h3>Votre demande</h3>
+        <dl>
+          <div><dt>Type de projet</dt><dd data-recap-type>Rénovation</dd></div>
+          <div><dt>Postes à nous confier</dt><dd data-recap-postes>Mission complète</dd></div>
+          <div><dt>Commune du chantier</dt><dd data-recap-lieu>à préciser</dd></div>
+          <div><dt>Avez-vous déjà un architecte ?</dt><dd data-recap-architecte>à préciser</dd></div>
+          <div><dt>Début des travaux souhaité</dt><dd data-recap-delai>à préciser</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="section coordonnees" id="coordonnees">
+  <div class="conteneur">
+    <h2 class="titre titre--moyen" data-anime="lignes"><span class="t-fin">Coordonnées</span></h2>
+    <div class="coordonnees-grille" data-anime="cascade">
+      <div><h3>Renovatech SPRL</h3><p>1200 Bruxelles<br>Quentin Royen, gérant</p></div>
+      <div><h3>Téléphone et WhatsApp</h3><p><a href="tel:+32476247158">+32 476 24 71 58</a><br><a href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a></p></div>
+      <div><h3>E-mail</h3><p><span class="selectionnable">info@renovatech.be</span></p></div>
+      <div><h3>Suivre nos chantiers</h3><p><a href="https://www.facebook.com/renovatech.be" target="_blank" rel="noopener" aria-label="Facebook, s&#39;ouvre dans un nouvel onglet">Facebook</a> · <a href="https://www.instagram.com/renovatech.be/" target="_blank" rel="noopener" aria-label="Instagram, s&#39;ouvre dans un nouvel onglet">Instagram</a> · <a href="https://www.linkedin.com/company/renovatech-be/" target="_blank" rel="noopener" aria-label="LinkedIn, s&#39;ouvre dans un nouvel onglet">LinkedIn</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair-480.webp" alt="Renovatech, entreprise générale en bâtiment" width="480" height="198" loading="lazy">
+      <p>Renovatech SPRL<br>1200 Bruxelles</p>
+    </div>
+    <div>
+      <p class="pied-titre">Téléphone et WhatsApp</p>
+      <p><a href="tel:+32476247158">+32 476 24 71 58</a><br><a href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a></p>
+      <p class="pied-titre">E-mail</p>
+      <p><span class="selectionnable">info@renovatech.be</span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/entreprise" data-libelle="L&#39;entreprise">L&#39;entreprise</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre nos chantiers</p>
+      <ul><li><a href="https://www.facebook.com/renovatech.be" target="_blank" rel="noopener" aria-label="Facebook, s&#39;ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.instagram.com/renovatech.be/" target="_blank" rel="noopener" aria-label="Instagram, s&#39;ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.linkedin.com/company/renovatech-be/" target="_blank" rel="noopener" aria-label="LinkedIn, s&#39;ouvre dans un nouvel onglet">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Renovatech</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32476247158">Appeler</a>
+  <a class="bouton bouton--contour" href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

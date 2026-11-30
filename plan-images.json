@@ -1,0 +1,260 @@
+[
+  {
+    "source": "recu/logo-clair.png",
+    "nom": "logo",
+    "role": "logo",
+    "alt": "Renovatech, entreprise générale en bâtiment"
+  },
+  {
+    "source": "recu/etal/accueil-2.jpg",
+    "nom": "bois-solaire",
+    "role": "ouverture",
+    "ratio": "1:1",
+    "mobile": "4:5",
+    "cadrage": [
+      50,
+      46
+    ],
+    "beaute": 4,
+    "page": "accueil",
+    "alt": "Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche"
+  },
+  {
+    "source": "recu/etal/realisations.jpg",
+    "nom": "kortenberg",
+    "role": "galerie",
+    "ratio": "3:2",
+    "mobile": "4:5",
+    "cadrage": [
+      57,
+      50
+    ],
+    "beaute": 4,
+    "page": "realisations",
+    "alt": "Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin"
+  },
+  {
+    "source": "recu/etal/realisations-2.jpg",
+    "nom": "villers",
+    "role": "galerie",
+    "ratio": "4:3",
+    "cadrage": [
+      50,
+      48
+    ],
+    "beaute": 3,
+    "alt": "Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place"
+  },
+  {
+    "source": "recu/etal/realisations-3.jpg",
+    "nom": "gembloux",
+    "role": "galerie",
+    "ratio": "4:3",
+    "cadrage": [
+      52,
+      40
+    ],
+    "beaute": 3,
+    "alt": "Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton"
+  },
+  {
+    "source": "recu/etal/realisations-4.jpg",
+    "nom": "thorembais",
+    "role": "vignette",
+    "ratio": "3:4",
+    "cadrage": [
+      55,
+      45
+    ],
+    "beaute": 2,
+    "alt": "Tuyaux de chauffage par le sol posés en boucles et ballon d'eau chaude dans une pièce en travaux"
+  },
+  {
+    "source": "recu/etal/accueil.jpg",
+    "nom": "facade-blanche",
+    "role": "vignette",
+    "ratio": "3:4",
+    "cadrage": [
+      50,
+      40
+    ],
+    "beaute": 2,
+    "alt": "Façade blanche contemporaine avec balcon, vue en contre-plongée"
+  },
+  {
+    "source": "recu/etal/partenaire-confiance.jpg",
+    "nom": "coursive",
+    "role": "vignette",
+    "ratio": "3:4",
+    "cadrage": [
+      50,
+      50
+    ],
+    "beaute": 2,
+    "alt": "Coursive en bois le long d'une façade vitrée, garde-corps métallique"
+  },
+  {
+    "source": "recu/partenaire-confiance-2.png",
+    "nom": "brique-ventre",
+    "role": "vignette",
+    "ratio": "431:313",
+    "beaute": 2,
+    "alt": "Tournage de l'émission Une Brique dans le Ventre dans un salon rénové, logo de l'émission à droite"
+  },
+  {
+    "source": "recu/grok/couche-gros-oeuvre.jpg",
+    "nom": "grok/couche-gros-oeuvre",
+    "role": "galerie",
+    "ratio": "4:5",
+    "page_plan": "accueil, savoir-faire",
+    "emplacement": "Le chantier couche par couche, couche 1",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "scene": "a red brick wall rising course by course on a fresh concrete footing, mortar joints neatly struck, a taut string line along the top course",
+    "alt": "Mur de briques rouges monté rang par rang sur une semelle en béton",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/couche-toiture.jpg",
+    "nom": "grok/couche-toiture",
+    "role": "galerie",
+    "ratio": "4:5",
+    "page_plan": "accueil, savoir-faire",
+    "emplacement": "Le chantier couche par couche, couche 2",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "scene": "natural slate roof tiles being laid in overlapping rows on pale spruce battens of a pitched roof, under a clear sky",
+    "alt": "Ardoises naturelles posées en rangs sur les lattes d'une toiture en pente",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/couche-isolation.jpg",
+    "nom": "grok/couche-isolation",
+    "role": "galerie",
+    "ratio": "4:5",
+    "page_plan": "accueil, savoir-faire",
+    "emplacement": "Le chantier couche par couche, couche 3",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "Clean finished work inside an attic under renovation: thick wood-fibre insulation boards fitted tightly between pale spruce rafters, a neat airtight membrane taped along the joints, soft daylight from a roof window, no people.",
+    "alt": "Panneaux isolants en fibre de bois serrés entre les chevrons d'un comble",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/couche-techniques.jpg",
+    "nom": "grok/couche-techniques",
+    "role": "galerie",
+    "ratio": "4:5",
+    "page_plan": "accueil, savoir-faire",
+    "emplacement": "Le chantier couche par couche, couche 4",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "Clean finished work inside a renovated utility room: underfloor heating pipes laid in tidy white loops on grey insulation panels, a neat heating distributor with coloured valves on the wall, copper and multilayer pipes running straight, no people.",
+    "alt": "Boucles de chauffage par le sol et collecteur dans une pièce technique",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/couche-parachevement.jpg",
+    "nom": "grok/couche-parachevement",
+    "role": "galerie",
+    "ratio": "4:5",
+    "page_plan": "accueil, savoir-faire",
+    "emplacement": "Le chantier couche par couche, couche 5",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "Clean finished work inside a renovated Belgian living room: smooth warm white lime plaster walls, wide oak floorboards, a tall window with slim frames letting in morning light, empty and calm, no furniture, no people.",
+    "alt": "Pièce terminée : murs enduits à la chaux, parquet de chêne et grande fenêtre",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/savoir-faire-ouverture.jpg",
+    "source_mobile": "recu/grok/savoir-faire-ouverture-mobile.jpg",
+    "nom": "grok/savoir-faire-ouverture",
+    "role": "ouverture",
+    "ratio": "16:9",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "page": "savoir-faire",
+    "page_plan": "savoir-faire",
+    "emplacement": "Ouverture, plein cadre",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "Wide interior view of a Belgian brick townhouse under renovation, ground floor opened up into one long space, exposed old red brick walls, a new steel beam and fresh timber joists overhead, a clean swept concrete floor, morning light pouring in from a tall back window, no people.",
+    "alt": "Rez-de-chaussée d'une maison en briques ouvert en un seul volume, nouvelle poutre et solives",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/entreprise-ouverture.jpg",
+    "nom": "grok/entreprise-ouverture",
+    "role": "ouverture",
+    "ratio": "4:5",
+    "mobile": "4:5",
+    "page": "entreprise",
+    "page_plan": "entreprise",
+    "emplacement": "Ouverture, moitié droite",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "scene": "architectural drawings of a house elevation unrolled on a pale wooden site table, held flat by a folding ruler and a pencil, a white safety helmet beside them",
+    "alt": "Plans d'architecte déroulés sur une table de chantier, mètre pliant et casque",
+    "beaute": 4,
+    "cadrage": [
+      47,
+      55
+    ]
+  },
+  {
+    "source": "recu/grok/architecte.jpg",
+    "nom": "grok/architecte",
+    "role": "galerie",
+    "ratio": "3:2",
+    "page_plan": "accueil",
+    "emplacement": "Avec votre architecte",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "Clean finished work inside a renovated room under construction: a tripod laser level projecting a thin green line across a freshly plastered wall, a rolled set of plans resting on a trestle, soft daylight, no people.",
+    "alt": "Niveau laser projetant une ligne verte sur un mur fraîchement enduit, plans roulés sur un tréteau",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/tradition.jpg",
+    "nom": "grok/tradition",
+    "role": "galerie",
+    "ratio": "3:2",
+    "page_plan": "savoir-faire",
+    "emplacement": "Techniques traditionnelles et méthodes nouvelles",
+    "priorite": "Conseillée",
+    "gabarit": "scene-metier",
+    "scene": "old red brick joints being repointed with pale lime mortar using a narrow pointing trowel",
+    "alt": "Rejointoiement d'un vieux mur de briques au mortier de chaux",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/contact-ouverture.jpg",
+    "nom": "grok/contact-ouverture",
+    "role": "ouverture",
+    "ratio": "4:3",
+    "mobile": "4:3",
+    "page": "contact",
+    "page_plan": "contact",
+    "emplacement": "Ouverture, à côté du numéro",
+    "priorite": "Conseillée",
+    "gabarit": "ouverture",
+    "scene": "a row of narrow Belgian red brick townhouses with tall windows and white stone sills",
+    "alt": "Rangée de maisons de ville en briques rouges après la pluie",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/page-404.jpg",
+    "nom": "grok/page-404",
+    "role": "404",
+    "ratio": "3:2",
+    "mobile": "3:2",
+    "page_plan": "404",
+    "emplacement": "Haut de la page 404",
+    "priorite": "Conseillée",
+    "gabarit": "lieu",
+    "consigne_scene": "Clean finished work inside a renovated empty room: a brand-new door frame standing in a freshly plastered wall, but the doorway opens onto a smooth plastered wall instead of a room, playful and tidy, oak floor, soft daylight, no people.",
+    "alt": "Encadrement de porte neuf qui donne sur un mur lisse",
+    "beaute": 4
+  }
+]

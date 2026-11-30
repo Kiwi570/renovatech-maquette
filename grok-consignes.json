@@ -1,0 +1,178 @@
+{
+  "client": "Renovatech",
+  "activite": "bâtiment",
+  "direction": "Les couches",
+  "date": "2026-11-26T13:23:43.529Z",
+  "images": [
+    {
+      "nom": "couche-gros-oeuvre",
+      "fichier": "couche-gros-oeuvre.jpg",
+      "page": "Accueil",
+      "emplacement": "Le chantier couche par couche, couche 1",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of a red brick wall rising course by course on a fresh concrete footing, mortar joints neatly struck, a taut string line along the top course on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "couche-toiture",
+      "fichier": "couche-toiture.jpg",
+      "page": "Accueil",
+      "emplacement": "Le chantier couche par couche, couche 2",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of natural slate roof tiles being laid in overlapping rows on pale spruce battens of a pitched roof, under a clear sky on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "couche-isolation",
+      "fichier": "couche-isolation.jpg",
+      "page": "Accueil",
+      "emplacement": "Le chantier couche par couche, couche 3",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Clean finished work inside an attic under renovation: thick wood-fibre insulation boards fitted tightly between pale spruce rafters, a neat airtight membrane taped along the joints, soft daylight from a roof window, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "couche-techniques",
+      "fichier": "couche-techniques.jpg",
+      "page": "Accueil",
+      "emplacement": "Le chantier couche par couche, couche 4",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "mécanismes"
+      ],
+      "consigne": "Clean finished work inside a renovated utility room: underfloor heating pipes laid in tidy white loops on grey insulation panels, a neat heating distributor with coloured valves on the wall, copper and multilayer pipes running straight, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. The assembly shown complete and mechanically accurate, every part mounted exactly as on a real working machine, nothing floating or held loose by hand; or the parts lying still on the bench, not assembled. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "couche-parachevement",
+      "fichier": "couche-parachevement.jpg",
+      "page": "Accueil",
+      "emplacement": "Le chantier couche par couche, couche 5",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Clean finished work inside a renovated Belgian living room: smooth warm white lime plaster walls, wide oak floorboards, a tall window with slim frames letting in morning light, empty and calm, no furniture, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "savoir-faire-ouverture",
+      "fichier": "savoir-faire-ouverture.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Ouverture, plein cadre (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Wide interior view of a Belgian brick townhouse under renovation, ground floor opened up into one long space, exposed old red brick walls, a new steel beam and fresh timber joists overhead, a clean swept concrete floor, morning light pouring in from a tall back window, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "savoir-faire-ouverture",
+      "fichier": "savoir-faire-ouverture-mobile.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Ouverture, plein cadre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Wide interior view of a Belgian brick townhouse under renovation, ground floor opened up into one long space, exposed old red brick walls, a new steel beam and fresh timber joists overhead, a clean swept concrete floor, morning light pouring in from a tall back window, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entreprise-ouverture",
+      "fichier": "entreprise-ouverture.jpg",
+      "page": "entreprise",
+      "emplacement": "Ouverture, moitié droite",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of architectural drawings of a house elevation unrolled on a pale wooden site table, held flat by a folding ruler and a pencil, a white safety helmet beside them on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "architecte",
+      "fichier": "architecte.jpg",
+      "page": "Accueil",
+      "emplacement": "Avec votre architecte",
+      "role": "galerie",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Clean finished work inside a renovated room under construction: a tripod laser level projecting a thin green line across a freshly plastered wall, a rolled set of plans resting on a trestle, soft daylight, no people. Landscape composition, aspect ratio 3:2. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "tradition",
+      "fichier": "tradition.jpg",
+      "page": "Accueil",
+      "emplacement": "Techniques traditionnelles et méthodes nouvelles",
+      "role": "galerie",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of old red brick joints being repointed with pale lime mortar using a narrow pointing trowel on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Landscape composition, aspect ratio 3:2. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact-ouverture",
+      "fichier": "contact-ouverture.jpg",
+      "page": "contact",
+      "emplacement": "Ouverture, à côté du numéro",
+      "role": "ouverture",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide view of a row of narrow Belgian red brick townhouses with tall windows and white stone sills seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "Accueil",
+      "emplacement": "Haut de la page 404",
+      "role": "404",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Clean finished work inside a renovated empty room: a brand-new door frame standing in a freshly plastered wall, but the doorway opens onto a smooth plastered wall instead of a room, playful and tidy, oak floor, soft daylight, no people. Landscape composition, aspect ratio 3:2, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, bright and reassuring mood, palette of warm lime white, pale oak, red cedar, slate grey and soft leaf green, soft side daylight of a clear morning, tactile Belgian red brick, pale spruce timber, lime plaster and natural slate, set in a quiet residential neighbourhood of Belgium on a clear spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "dossier": "/Users/paul/Downloads/renovatech-recu",
+  "date": "2026-11-26T13:15:59.926Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 1933,
+      "hauteur": 798,
+      "ratio": "2.42",
+      "ratio_valeur": 2.422,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 128210,
+      "transparence": true,
+      "sujet": {
+        "x": 3.2,
+        "y": 6,
+        "l": 95.2,
+        "h": 54.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        41
+      ],
+      "cadrage_css": "47% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 56,
+        "bruit": 0.05,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "RENOVATECH · ENTREPRISE GÉNÉRALE EN BÂTIMENT",
+        "blocs": 2,
+        "surface": 21.4,
+        "details": [
+          {
+            "texte": "RENOVATECH",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ENTREPRISE GÉNÉRALE EN BÂTIMENT",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1484666656540000",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "finalizing-construction-plans.jpg",
+      "nom": "finalizing-construction-plans",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 368355,
+      "transparence": false,
+      "sujet": {
+        "x": 20,
+        "y": 1.9,
+        "l": 45.5,
+        "h": 98.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        56,
+        32
+      ],
+      "cadrage_css": "56% 32%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 52.4,
+        "bruit": 1.03,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "67070b1a1a1a3058",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "realisations.jpg",
+      "nom": "realisations",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1331,
+      "ratio": "3:2",
+      "ratio_valeur": 1.503,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 732371,
+      "transparence": false,
+      "sujet": {
+        "x": 31,
+        "y": 29,
+        "l": 54.1,
+        "h": 44.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        49
+      ],
+      "cadrage_css": "58% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 88.8,
+        "bruit": 1.34,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d0e9c1c9a0e670c0",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "accueil.jpg",
+      "nom": "accueil",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 185502,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 29.7,
+        "l": 100,
+        "h": 61.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        54
+      ],
+      "cadrage_css": "48% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 18.7,
+        "bruit": 0.34,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f88166343eb6fec7",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "accueil-2.jpg",
+      "nom": "accueil-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 704734,
+      "transparence": false,
+      "sujet": {
+        "x": 5.2,
+        "y": 0.7,
+        "l": 87.4,
+        "h": 83,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        42
+      ],
+      "cadrage_css": "52% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 76.3,
+        "bruit": 1.1,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8d61c1ed49999918",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "realisations-2.jpg",
+      "nom": "realisations-2",
+      "drapeau": "lieu",
+      "largeur": 1159,
+      "hauteur": 869,
+      "ratio": "4:3",
+      "ratio_valeur": 1.334,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 204110,
+      "transparence": false,
+      "sujet": {
+        "x": 6.7,
+        "y": 9.1,
+        "l": 92.4,
+        "h": 90.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        46
+      ],
+      "cadrage_css": "49% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 82.6,
+        "bruit": 0.94,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1159 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e67f5fffffe3aba3",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "realisations-3.jpg",
+      "nom": "realisations-3",
+      "drapeau": "lieu",
+      "largeur": 1159,
+      "hauteur": 869,
+      "ratio": "4:3",
+      "ratio_valeur": 1.334,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 159042,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 38.2,
+        "l": 23.5,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        51
+      ],
+      "cadrage_css": "45% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 24.4,
+        "bruit": 1.06,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "1159 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d9b3a564ce9a68b3",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "partenaire-confiance.jpg",
+      "nom": "partenaire-confiance",
+      "drapeau": "autre",
+      "largeur": 688,
+      "hauteur": 916,
+      "ratio": "3:4",
+      "ratio_valeur": 0.751,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 208525,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 32.4,
+        "l": 52.9,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        43
+      ],
+      "cadrage_css": "47% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 112.6,
+        "bruit": 1.4,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "688 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0f03206a6cf8505",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "realisations-4.jpg",
+      "nom": "realisations-4",
+      "drapeau": "lieu",
+      "largeur": 480,
+      "hauteur": 640,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 345747,
+      "transparence": false,
+      "sujet": {
+        "x": 38.5,
+        "y": 8.3,
+        "l": 61.5,
+        "h": 68.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        49
+      ],
+      "cadrage_css": "61% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 40.9,
+        "bruit": 1.6,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ЧЕСТА · JRECTA EL · RECTICEL · REC",
+        "blocs": 4,
+        "surface": 1.9,
+        "details": [
+          {
+            "texte": "ЧЕСТА",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JRECTA EL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RECTICEL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "REC",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "cb4dcdc5e4effeff",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "partenaire-confiance-2.png",
+      "nom": "partenaire-confiance-2",
+      "drapeau": "produit",
+      "largeur": 431,
+      "hauteur": 313,
+      "ratio": "1.38",
+      "ratio_valeur": 1.377,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 256570,
+      "transparence": true,
+      "sujet": {
+        "x": 31,
+        "y": 26.9,
+        "l": 46.1,
+        "h": 60.9,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        54,
+        45
+      ],
+      "cadrage_css": "54% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 35.9,
+        "bruit": 1.2,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "431 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "UNE · DANS · ENTRE · une",
+        "blocs": 4,
+        "surface": 4.2,
+        "details": [
+          {
+            "texte": "UNE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "DANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENTRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "une",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "4d4e160a136be963",
+      "drapeaux": [
+        "produit",
+        "2 visages",
+        "petite",
+        "filigrane ou marque"
+      ]
+    }
+  ]
+}

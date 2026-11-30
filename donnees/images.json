@@ -1,0 +1,1474 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "Renovatech, entreprise générale en bâtiment",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "da1d92eb2d90eb9c",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 7876,
+      "logo-480.webp": 18130
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Renovatech, entreprise générale en bâtiment\", sizes: '240px' })"
+  },
+  "bois-solaire": {
+    "nom": "bois-solaire",
+    "source": "recu/etal/accueil-2.jpg",
+    "role": "ouverture",
+    "alt": "Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "594e45a3a30954bf",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 46%"
+    },
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "bois-solaire-640.webp",
+      "bois-solaire-1280.webp",
+      "bois-solaire-1920.webp",
+      "bois-solaire-mobile-640.webp",
+      "bois-solaire-mobile-1080.webp"
+    ],
+    "poids": {
+      "bois-solaire-640.webp": 98952,
+      "bois-solaire-1280.webp": 272712,
+      "bois-solaire-1920.webp": 304252,
+      "bois-solaire-mobile-640.webp": 119272,
+      "bois-solaire-mobile-1080.webp": 240366
+    },
+    "media": "c.media({ nom: 'bois-solaire', alt: \"Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche\", cadrage: '50% 46%', cadrageMobile: '50% 46%', sizes: '100vw', priorite: true })"
+  },
+  "kortenberg": {
+    "nom": "kortenberg",
+    "source": "recu/etal/realisations.jpg",
+    "role": "galerie",
+    "alt": "Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5feaf13836c7753e",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "57% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 97,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1997,
+      "height": 1331,
+      "source": [
+        2000,
+        1331
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kortenberg-1024.webp",
+      "kortenberg-1168.webp",
+      "kortenberg-1600.webp",
+      "kortenberg-mobile-640.webp",
+      "kortenberg-mobile-1080.webp"
+    ],
+    "poids": {
+      "kortenberg-1024.webp": 146276,
+      "kortenberg-1168.webp": 187876,
+      "kortenberg-1600.webp": 265322,
+      "kortenberg-mobile-640.webp": 92322,
+      "kortenberg-mobile-1080.webp": 210606
+    },
+    "media": "c.media({ nom: 'kortenberg', alt: \"Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin\", cadrage: '57% 50%', cadrageMobile: '50% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "villers": {
+    "nom": "villers",
+    "source": "recu/etal/realisations-2.jpg",
+    "role": "galerie",
+    "alt": "Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "07f0030b39be3af6",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1159,
+      "height": 869,
+      "source": [
+        1159,
+        869
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1159 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,38 fois (source de 1159 px après recadrage)"
+    ],
+    "fichiers": [
+      "villers-1024.webp",
+      "villers-1168.webp",
+      "villers-1600.webp"
+    ],
+    "poids": {
+      "villers-1024.webp": 74976,
+      "villers-1168.webp": 87768,
+      "villers-1600.webp": 129386
+    },
+    "media": "c.media({ nom: 'villers', alt: \"Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "gembloux": {
+    "nom": "gembloux",
+    "source": "recu/etal/realisations-3.jpg",
+    "role": "galerie",
+    "alt": "Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "481d8ce10e50b1db",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 40%",
+    "sujet": {
+      "x": 15.6,
+      "y": 4.2,
+      "l": 78.1,
+      "h": 79.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1159,
+      "height": 869,
+      "source": [
+        1159,
+        869
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1159 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,38 fois (source de 1159 px après recadrage)"
+    ],
+    "fichiers": [
+      "gembloux-1024.webp",
+      "gembloux-1168.webp",
+      "gembloux-1600.webp"
+    ],
+    "poids": {
+      "gembloux-1024.webp": 60040,
+      "gembloux-1168.webp": 70802,
+      "gembloux-1600.webp": 102816
+    },
+    "media": "c.media({ nom: 'gembloux', alt: \"Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton\", cadrage: '52% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "thorembais": {
+    "nom": "thorembais",
+    "source": "recu/etal/realisations-4.jpg",
+    "role": "vignette",
+    "alt": "Tuyaux de chauffage par le sol posés en boucles et ballon d'eau chaude dans une pièce en travaux",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "e6960137315d80d5",
+    "ratio": "3:4",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "55% 45%",
+    "sujet": {
+      "x": 33.3,
+      "y": 0,
+      "l": 66.7,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 480,
+      "height": 640,
+      "source": [
+        480,
+        640
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 800",
+      "480 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 480 px après recadrage)"
+    ],
+    "fichiers": [
+      "thorembais-640.webp"
+    ],
+    "poids": {
+      "thorembais-640.webp": 43350
+    },
+    "media": "c.media({ nom: 'thorembais', alt: \"Tuyaux de chauffage par le sol posés en boucles et ballon d'eau chaude dans une pièce en travaux\", cadrage: '55% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "facade-blanche": {
+    "nom": "facade-blanche",
+    "source": "recu/etal/accueil.jpg",
+    "role": "vignette",
+    "alt": "Façade blanche contemporaine avec balcon, vue en contre-plongée",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "89f1ac12d9813366",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 32%",
+    "sujet": {
+      "x": 0,
+      "y": 19.1,
+      "l": 95.5,
+      "h": 80.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 223,
+      "width": 1333,
+      "height": 1777,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "facade-blanche-640.webp",
+      "facade-blanche-800.webp"
+    ],
+    "poids": {
+      "facade-blanche-640.webp": 20140,
+      "facade-blanche-800.webp": 27284
+    },
+    "media": "c.media({ nom: 'facade-blanche', alt: \"Façade blanche contemporaine avec balcon, vue en contre-plongée\", cadrage: '50% 32%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "coursive": {
+    "nom": "coursive",
+    "source": "recu/etal/partenaire-confiance.jpg",
+    "role": "vignette",
+    "alt": "Coursive en bois le long d'une façade vitrée, garde-corps métallique",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "b41c6512014b0eee",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 9.4,
+      "l": 100,
+      "h": 90.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 687,
+      "height": 916,
+      "source": [
+        688,
+        916
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "688 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,16 fois (source de 687 px après recadrage)"
+    ],
+    "fichiers": [
+      "coursive-640.webp",
+      "coursive-800.webp"
+    ],
+    "poids": {
+      "coursive-640.webp": 88982,
+      "coursive-800.webp": 118016
+    },
+    "media": "c.media({ nom: 'coursive', alt: \"Coursive en bois le long d'une façade vitrée, garde-corps métallique\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "brique-ventre": {
+    "nom": "brique-ventre",
+    "source": "recu/partenaire-confiance-2.png",
+    "role": "vignette",
+    "alt": "Tournage de l'émission Une Brique dans le Ventre dans un salon rénové, logo de l'émission à droite",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "265eafc1b926efb6",
+    "ratio": "431:313",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 45%",
+    "sujet": {
+      "x": 31,
+      "y": 26.9,
+      "l": 46.1,
+      "h": 60.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 431,
+      "height": 313,
+      "source": [
+        431,
+        313
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 800",
+      "431 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,48 fois (source de 431 px après recadrage)"
+    ],
+    "fichiers": [
+      "brique-ventre-640.webp"
+    ],
+    "poids": {
+      "brique-ventre-640.webp": 30656
+    },
+    "media": "c.media({ nom: 'brique-ventre', alt: \"Tournage de l'émission Une Brique dans le Ventre dans un salon rénové, logo de l'émission à droite\", cadrage: '54% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '431 / 313' })"
+  },
+  "grok/couche-gros-oeuvre": {
+    "nom": "grok/couche-gros-oeuvre",
+    "source": "recu/grok/couche-gros-oeuvre.jpg",
+    "role": "galerie",
+    "alt": "Mur de briques rouges monté rang par rang sur une semelle en béton",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b2379e2faa14e35a",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 50%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 90.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 244,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/couche-gros-oeuvre-1024.webp",
+      "grok/couche-gros-oeuvre-1168.webp",
+      "grok/couche-gros-oeuvre-1600.webp"
+    ],
+    "poids": {
+      "grok/couche-gros-oeuvre-1024.webp": 217396,
+      "grok/couche-gros-oeuvre-1168.webp": 254252,
+      "grok/couche-gros-oeuvre-1600.webp": 290244
+    },
+    "media": "c.media({ nom: 'grok/couche-gros-oeuvre', alt: \"Mur de briques rouges monté rang par rang sur une semelle en béton\", cadrage: '57% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/couche-toiture": {
+    "nom": "grok/couche-toiture",
+    "source": "recu/grok/couche-toiture.jpg",
+    "role": "galerie",
+    "alt": "Ardoises naturelles posées en rangs sur les lattes d'une toiture en pente",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d8c7a3f29db4b9c6",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/couche-toiture-1024.webp",
+      "grok/couche-toiture-1168.webp",
+      "grok/couche-toiture-1600.webp"
+    ],
+    "poids": {
+      "grok/couche-toiture-1024.webp": 149276,
+      "grok/couche-toiture-1168.webp": 178822,
+      "grok/couche-toiture-1600.webp": 246998
+    },
+    "media": "c.media({ nom: 'grok/couche-toiture', alt: \"Ardoises naturelles posées en rangs sur les lattes d'une toiture en pente\", cadrage: '55% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/couche-isolation": {
+    "nom": "grok/couche-isolation",
+    "source": "recu/grok/couche-isolation.jpg",
+    "role": "galerie",
+    "alt": "Panneaux isolants en fibre de bois serrés entre les chevrons d'un comble",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bb19302dde55ba35",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/couche-isolation-1024.webp",
+      "grok/couche-isolation-1168.webp",
+      "grok/couche-isolation-1600.webp"
+    ],
+    "poids": {
+      "grok/couche-isolation-1024.webp": 126676,
+      "grok/couche-isolation-1168.webp": 156368,
+      "grok/couche-isolation-1600.webp": 229160
+    },
+    "media": "c.media({ nom: 'grok/couche-isolation', alt: \"Panneaux isolants en fibre de bois serrés entre les chevrons d'un comble\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/couche-techniques": {
+    "nom": "grok/couche-techniques",
+    "source": "recu/grok/couche-techniques.jpg",
+    "role": "galerie",
+    "alt": "Boucles de chauffage par le sol et collecteur dans une pièce technique",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a5f6f6fb86e97cd3",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 284,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/couche-techniques-1024.webp",
+      "grok/couche-techniques-1168.webp",
+      "grok/couche-techniques-1600.webp"
+    ],
+    "poids": {
+      "grok/couche-techniques-1024.webp": 142736,
+      "grok/couche-techniques-1168.webp": 173376,
+      "grok/couche-techniques-1600.webp": 248390
+    },
+    "media": "c.media({ nom: 'grok/couche-techniques', alt: \"Boucles de chauffage par le sol et collecteur dans une pièce technique\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/couche-parachevement": {
+    "nom": "grok/couche-parachevement",
+    "source": "recu/grok/couche-parachevement.jpg",
+    "role": "galerie",
+    "alt": "Pièce terminée : murs enduits à la chaux, parquet de chêne et grande fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4f2c490bf86d0482",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "66% 50%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 90
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/couche-parachevement-1024.webp",
+      "grok/couche-parachevement-1168.webp",
+      "grok/couche-parachevement-1600.webp"
+    ],
+    "poids": {
+      "grok/couche-parachevement-1024.webp": 118262,
+      "grok/couche-parachevement-1168.webp": 141340,
+      "grok/couche-parachevement-1600.webp": 199962
+    },
+    "media": "c.media({ nom: 'grok/couche-parachevement', alt: \"Pièce terminée : murs enduits à la chaux, parquet de chêne et grande fenêtre\", cadrage: '66% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/savoir-faire-ouverture": {
+    "nom": "grok/savoir-faire-ouverture",
+    "source": "recu/grok/savoir-faire-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Rez-de-chaussée d'une maison en briques ouvert en un seul volume, nouvelle poutre et solives",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6661564a13a06815",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 47%"
+    },
+    "cadrage": "44% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/savoir-faire-ouverture-640.webp",
+      "grok/savoir-faire-ouverture-1280.webp",
+      "grok/savoir-faire-ouverture-1920.webp",
+      "grok/savoir-faire-ouverture-mobile-640.webp",
+      "grok/savoir-faire-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/savoir-faire-ouverture-640.webp": 28824,
+      "grok/savoir-faire-ouverture-1280.webp": 97844,
+      "grok/savoir-faire-ouverture-1920.webp": 174194,
+      "grok/savoir-faire-ouverture-mobile-640.webp": 91852,
+      "grok/savoir-faire-ouverture-mobile-1080.webp": 217344
+    },
+    "media": "c.media({ nom: 'grok/savoir-faire-ouverture', alt: \"Rez-de-chaussée d'une maison en briques ouvert en un seul volume, nouvelle poutre et solives\", cadrage: '44% 50%', cadrageMobile: '49% 47%', sizes: '100vw', priorite: true })"
+  },
+  "grok/entreprise-ouverture": {
+    "nom": "grok/entreprise-ouverture",
+    "source": "recu/grok/entreprise-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Plans d'architecte déroulés sur une table de chantier, mètre pliant et casque",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d5407b2f63133723",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 12.5,
+      "l": 100,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 112,
+      "top": 0,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        1600,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 1280 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/entreprise-ouverture-640.webp",
+      "grok/entreprise-ouverture-1280.webp",
+      "grok/entreprise-ouverture-1920.webp",
+      "grok/entreprise-ouverture-mobile-640.webp",
+      "grok/entreprise-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/entreprise-ouverture-640.webp": 49946,
+      "grok/entreprise-ouverture-1280.webp": 130772,
+      "grok/entreprise-ouverture-1920.webp": 203194,
+      "grok/entreprise-ouverture-mobile-640.webp": 49946,
+      "grok/entreprise-ouverture-mobile-1080.webp": 105546
+    },
+    "media": "c.media({ nom: 'grok/entreprise-ouverture', alt: \"Plans d'architecte déroulés sur une table de chantier, mètre pliant et casque\", cadrage: '50% 55%', cadrageMobile: '50% 55%', sizes: '100vw', priorite: true })"
+  },
+  "grok/architecte": {
+    "nom": "grok/architecte",
+    "source": "recu/grok/architecte.jpg",
+    "role": "galerie",
+    "alt": "Niveau laser projetant une ligne verte sur un mur fraîchement enduit, plans roulés sur un tréteau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2171d19c5e28575c",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/architecte-1024.webp",
+      "grok/architecte-1168.webp",
+      "grok/architecte-1600.webp"
+    ],
+    "poids": {
+      "grok/architecte-1024.webp": 48812,
+      "grok/architecte-1168.webp": 61122,
+      "grok/architecte-1600.webp": 104392
+    },
+    "media": "c.media({ nom: 'grok/architecte', alt: \"Niveau laser projetant une ligne verte sur un mur fraîchement enduit, plans roulés sur un tréteau\", cadrage: '49% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/tradition": {
+    "nom": "grok/tradition",
+    "source": "recu/grok/tradition.jpg",
+    "role": "galerie",
+    "alt": "Rejointoiement d'un vieux mur de briques au mortier de chaux",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e2e70a6d0c0cdd14",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/tradition-1024.webp",
+      "grok/tradition-1168.webp",
+      "grok/tradition-1600.webp"
+    ],
+    "poids": {
+      "grok/tradition-1024.webp": 142228,
+      "grok/tradition-1168.webp": 168862,
+      "grok/tradition-1600.webp": 254604
+    },
+    "media": "c.media({ nom: 'grok/tradition', alt: \"Rejointoiement d'un vieux mur de briques au mortier de chaux\", cadrage: '55% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Rangée de maisons de ville en briques rouges après la pluie",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "22c343dc6a5a7ae1",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 1536 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-640.webp",
+      "grok/contact-ouverture-1280.webp",
+      "grok/contact-ouverture-1920.webp",
+      "grok/contact-ouverture-mobile-640.webp",
+      "grok/contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-640.webp": 74706,
+      "grok/contact-ouverture-1280.webp": 250058,
+      "grok/contact-ouverture-1920.webp": 288410,
+      "grok/contact-ouverture-mobile-640.webp": 74706,
+      "grok/contact-ouverture-mobile-1080.webp": 193032
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Rangée de maisons de ville en briques rouges après la pluie\", cadrage: '50% 48%', cadrageMobile: '50% 48%', sizes: '100vw', priorite: true })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Encadrement de porte neuf qui donne sur un mur lisse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4fa25541695d78a2",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "3:2",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "74% 66%"
+    },
+    "cadrage": "74% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 22.7,
+      "l": 100,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 14406,
+      "grok/page-404-1280.webp": 46740,
+      "grok/page-404-1920.webp": 82776,
+      "grok/page-404-mobile-640.webp": 14406,
+      "grok/page-404-mobile-1080.webp": 35924
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Encadrement de porte neuf qui donne sur un mur lisse\", cadrage: '74% 66%', cadrageMobile: '74% 66%', sizes: '100vw', ratio: '3 / 2' })"
+  }
+}

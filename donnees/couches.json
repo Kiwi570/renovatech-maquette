@@ -1,0 +1,7 @@
+[
+  { "id": "gros-oeuvre", "nom": "Gros œuvre", "court": "gros œuvre", "texte": "Fondations, maçonnerie et structure : la base de toute rénovation, extension ou construction.", "image": "grok/couche-gros-oeuvre", "alt": "Mur de briques rouges monté rang par rang sur une semelle en béton" },
+  { "id": "toiture", "nom": "Toiture", "court": "toiture", "texte": "Charpente et couverture : un toit sain et étanche, qui protège tout le reste.", "image": "grok/couche-toiture", "alt": "Ardoises naturelles posées en rangs sur les lattes d'une toiture en pente" },
+  { "id": "isolation", "nom": "Isolation", "court": "isolation", "texte": "Toiture, murs et sols isolés, dans le respect des exigences de performance énergétique des bâtiments.", "image": "grok/couche-isolation", "alt": "Panneaux isolants en fibre de bois serrés entre les chevrons d'un comble" },
+  { "id": "techniques", "nom": "Chauffage et sanitaires", "court": "chauffage et sanitaires", "texte": "Chauffage, eau chaude et salles d'eau, posés avant les finitions.", "image": "grok/couche-techniques", "alt": "Boucles de chauffage par le sol et collecteur dans une pièce technique" },
+  { "id": "parachevement", "nom": "Parachèvement", "court": "parachèvement", "texte": "Enduits, sols et menuiseries intérieures : les finitions qui rendent la maison habitable.", "image": "grok/couche-parachevement", "alt": "Pièce terminée : murs enduits à la chaux, parquet de chêne et grande fenêtre" }
+]

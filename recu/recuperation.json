@@ -1,0 +1,252 @@
+{
+  "site": "https://www.renovatech.be/",
+  "date": "2026-11-26T13:15:56.695Z",
+  "pages": [
+    "https://www.renovatech.be/"
+  ],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "origine": "https://static.wixstatic.com/media/413e38_61a56d61466c40dfa4b4f8661a4c77ea~mv2.png",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 1933,
+      "hauteur": 798,
+      "poids": 128210,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "finalizing-construction-plans.jpg",
+      "nom": "finalizing-construction-plans",
+      "origine": "https://static.wixstatic.com/media/11062b_fb2b8818c21a4f429a8bbc049e6faa44~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Finalizing Construction Plans",
+        "legende": "",
+        "titre": "",
+        "section": "Contactez-nous",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5000,
+      "hauteur_origine": 3333,
+      "poids": 368355,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "realisations.jpg",
+      "nom": "realisations",
+      "origine": "https://static.wixstatic.com/media/413e38_0be3964a53f44460a705e2071605c402~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Nos réalisations",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1331,
+      "largeur_origine": 4256,
+      "hauteur_origine": 2832,
+      "poids": 732371,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "accueil.jpg",
+      "nom": "accueil",
+      "origine": "https://static.wixstatic.com/media/559523_2e5e7e236742471c815f27e0812a9521~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 1333,
+      "hauteur": 2000,
+      "largeur_origine": 2304,
+      "hauteur_origine": 3456,
+      "poids": 185502,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "accueil-2.jpg",
+      "nom": "accueil-2",
+      "origine": "https://static.wixstatic.com/media/559523_1d95f20a8b6c4585a6b1f00d1388d91e~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 2911,
+      "hauteur_origine": 2183,
+      "poids": 704734,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "realisations-2.jpg",
+      "nom": "realisations-2",
+      "origine": "https://static.wixstatic.com/media/559523_2a4ed63ba65f429d81db0693572586a6~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Nos réalisations",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 1159,
+      "hauteur": 869,
+      "poids": 204110,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "realisations-3.jpg",
+      "nom": "realisations-3",
+      "origine": "https://static.wixstatic.com/media/559523_ccd7212a8ef24c578169a12293abc8db~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Nos réalisations",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 1159,
+      "hauteur": 869,
+      "poids": 159042,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "partenaire-confiance.jpg",
+      "nom": "partenaire-confiance",
+      "origine": "https://static.wixstatic.com/media/559523_555800a171cd4498983dca31a02f4b2f~mv2.avif",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Votre partenaire de confiance",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 688,
+      "hauteur": 916,
+      "poids": 208525,
+      "format": "heif",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "realisations-4.jpg",
+      "nom": "realisations-4",
+      "origine": "https://static.wixstatic.com/media/413e38_718a07bd22904e5eb358657ee3c512b2~mv2.jpg",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Nos réalisations",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 480,
+      "hauteur": 640,
+      "poids": 345747,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "partenaire-confiance-2.png",
+      "nom": "partenaire-confiance-2",
+      "origine": "https://static.wixstatic.com/media/559523_adf3a2a62d1b4f268908762cc27040b2~mv2.png",
+      "page": "https://www.renovatech.be/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Votre partenaire de confiance",
+        "page": "Accueil",
+        "fichier_origine": ""
+      },
+      "largeur": 431,
+      "hauteur": 313,
+      "poids": 256570,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "produit"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://static.wixstatic.com/media/11062b_366f7fdbcafc4effaeddb0dba92014c1~mv2.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_60c5fc4a3ecd49f2a697206b09eeace1~mv2.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_6e9638ad803e4099a6116eb750b5a584~mv2.png",
+      "raison": "icone"
+    }
+  ]
+}

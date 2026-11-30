@@ -1,0 +1,9 @@
+[
+  { "id": "bois-solaire", "image": "bois-solaire", "titre": "Volume en bardage bois et panneaux solaires", "cadrage": "50% 46%", "alt": "Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche" },
+  { "id": "facade-blanche", "image": "facade-blanche", "titre": "Façade blanche et balcon", "cadrage": "50% 40%", "alt": "Façade blanche contemporaine avec balcon, vue en contre-plongée" },
+  { "id": "coursive", "image": "coursive", "titre": "Coursive en bois le long d'une façade vitrée", "cadrage": "50% 50%", "alt": "Coursive en bois le long d'une façade vitrée, garde-corps métallique" },
+  { "id": "kortenberg-photo", "image": "kortenberg", "titre": "Kortenberg, rénovation complète", "cadrage": "57% 50%", "alt": "Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin" },
+  { "id": "villers-photo", "image": "villers", "titre": "Villers, nouvelle construction", "cadrage": "50% 48%", "alt": "Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place" },
+  { "id": "gembloux-photo", "image": "gembloux", "titre": "Gembloux, isolation et toiture", "cadrage": "52% 40%", "alt": "Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton" },
+  { "id": "thorembais-photo", "image": "thorembais", "titre": "Thorembais, chauffage et sanitaires", "cadrage": "55% 45%", "alt": "Tuyaux de chauffage par le sol posés en boucles et ballon d'eau chaude dans une pièce en travaux" }
+]

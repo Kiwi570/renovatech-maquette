@@ -1,0 +1,24 @@
+{
+  "siteActuel": "www.renovatech.be",
+  "pagesTypes": [
+    "/",
+    "/realisations",
+    "/savoir-faire",
+    "/entreprise",
+    "/contact"
+  ],
+  "effets": [
+    "maison-ouverture",
+    "chantier",
+    "mission",
+    "couches",
+    "carte-chantiers",
+    "maison-plein",
+    "numero"
+  ],
+  "grille": {
+    "dispenses": {
+      "voile": "glisse : le voile monte comme une couche qu'on pose, geste du métier (les couches du chantier)"
+    }
+  }
+}

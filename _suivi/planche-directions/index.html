@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renovatech · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE : planche de directeur artistique, sobre, pour choisir vite.
+IDEA : trois échantillons de matière posés côte à côte, comme sur une table de chantier.
+PICTURE : pour chaque direction, un premier écran en miniature avec la vraie photo du client.
+COLOUR and TYPE : chaque direction montre sa propre palette ; la planche reste neutre.
+LAYOUT : une direction par bande, miniature à gauche, palette, polices et plan à droite.
+*/
+:root{color-scheme:light;--bg:#f6f5f2;--ink:#1b1d1c;--mut:#5b605c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+header{padding:28px max(5vw,16px) 8px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+header img{height:54px;width:auto}
+header h1{font:600 26px/1.15 "Instrument Sans",sans-serif;margin:0}
+header p{margin:4px 0 0;color:var(--mut);max-width:70ch}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px);border-top:1px solid #ddd9d0}
+.dir{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);max-width:1240px;margin:auto}
+@media(max-width:860px){.dir{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-weight:600;font-size:13px;padding:3px 10px;border-radius:99px;background:#1b1d1c;color:#fff;margin-bottom:8px}
+.tag.rec{background:#2F6B1F}
+h2{font:600 24px/1.2 "Instrument Sans",sans-serif;margin:0 0 6px}
+.lead{margin:0 0 14px;color:#2c302d}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;margin:10px 0 14px}
+.sw div{border-radius:10px;padding:10px;min-height:76px;font-size:13px;line-height:1.3;border:1px solid rgba(0,0,0,.08)}
+.sw b{display:block;font-size:13px}
+dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;margin:0;font-size:15px}
+dt{color:var(--mut)}dd{margin:0}
+ol{margin:6px 0 0;padding-left:1.3em;font-size:15px}
+/* miniatures */
+.ecran{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/10;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.ecran img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nav{position:absolute;left:0;right:0;top:0;height:9%;display:flex;align-items:center;justify-content:space-between;padding:0 4%;font-size:clamp(8px,1vw,12px);z-index:2}
+.nav i{font-style:normal;padding:.35em .9em;border-radius:99px}
+/* A */
+.A{background:#F3F0E8}
+.A .nav{background:#F3F0E8;color:#1D2420}.A .nav i{background:#2F6B1F;color:#fff}
+.A .ph{clip-path:polygon(50% 0,100% 26%,100% 100%,0 100%,0 26%);left:46%!important;width:50%!important;top:16%!important;height:78%!important}
+.A .stack{position:absolute;left:43%;top:14%;width:56%;height:82%}
+.A .stack span{position:absolute;inset:0;clip-path:polygon(50% 0,100% 26%,100% 100%,0 100%,0 26%)}
+.A .t{position:absolute;left:5%;top:24%;width:38%;font-family:Archivo,sans-serif;font-stretch:108%;color:#1D2420;font-size:clamp(14px,2.5vw,31px);line-height:1.02}
+.A .t b{font-weight:800;color:#2F6B1F;display:block}.A .t span{font-weight:200;display:block}
+.A .s{position:absolute;left:5%;top:66%;width:36%;font-size:clamp(8px,1vw,12px);color:#3a403c}
+.A .btn{position:absolute;left:5%;bottom:9%;background:#2F6B1F;color:#fff;font-size:clamp(8px,1vw,12px);padding:.6em 1.2em;border-radius:99px}
+/* B */
+.B{background:#22282C}
+.B .nav{background:#22282C;color:#EEF0EC}.B .nav i{background:#A84A26;color:#fff}
+.B .half{position:absolute;right:0;top:9%;bottom:0;width:56%;overflow:hidden}
+.B .half img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 0 0 48%)}
+.B .half svg{position:absolute;inset:0;width:100%;height:100%}
+.B .t{position:absolute;left:5%;top:26%;width:40%;font-family:Fraunces,serif;font-weight:400;color:#EEF0EC;font-size:clamp(17px,3vw,38px);line-height:1.02}
+.B .t em{color:#E07A4A}
+.B .s{position:absolute;left:5%;top:64%;width:36%;font-size:clamp(8px,1vw,12px);color:#c9cfca}
+.B .btn{position:absolute;left:5%;bottom:9%;background:#A84A26;color:#fff;font-size:clamp(8px,1vw,12px);padding:.6em 1.2em;border-radius:4px}
+/* C */
+.C{background:#FFFFFF}
+.C .nav{background:#141614;color:#fff}.C .nav i{background:#88B818;color:#141614}
+.C .ph{top:9%!important;height:91%!important;filter:grayscale(.15)}
+.C .cart{position:absolute;left:4%;bottom:7%;width:54%;background:#fff;border:2px solid #141614;font-family:Archivo,sans-serif}
+.C .cart .t{font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(13px,2.4vw,30px);line-height:.95;padding:4% 5% 3%;color:#141614}
+.C .cart .row{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:2px solid #141614;font-size:clamp(7px,.9vw,11px)}
+.C .cart .row span{padding:4% 6%;border-right:2px solid #141614}.C .cart .row span:last-child{border:0;background:#88B818}
+.note{max-width:1240px;margin:auto;font-size:15px;color:#2c302d}
+.note li{margin:3px 0}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.png" alt="Logo Renovatech, entreprise générale en bâtiment">
+  <div>
+    <h1>Trois directions pour la maquette Renovatech</h1>
+    <p>Chaque miniature utilise une vraie photo du client (maison à bardage bois et panneaux solaires). Contrastes mesurés : texte des boutons et mots en couleur à 4,8:1 au moins.</p>
+  </div>
+</header>
+
+<section class="band">
+ <div class="dir">
+  <div class="ecran A" aria-label="Premier écran, direction A">
+    <div class="nav"><span><b>RENOVA</b>TECH</span><span>Réalisations · Savoir-faire · L'entreprise · <i>Demander un devis</i></span></div>
+    <div class="stack"><span style="background:#C8DE98;transform:translate(-9%,6%)"></span><span style="background:#9BCB4B;transform:translate(-4.5%,3%)"></span></div>
+    <img class="ph" src="img/accueil-2.webp" alt="">
+    <div class="t"><span>Rénover</span><b>avec votre</b><span>architecte</span></div>
+    <div class="s">Du gros œuvre au parachèvement, en mission complète ou partielle. Bruxelles et Brabant.</div>
+    <span class="btn">Parler de votre projet</span>
+  </div>
+  <div>
+    <span class="tag rec">A · recommandée</span>
+    <h2>Les couches</h2>
+    <p class="lead">Les trois maisons vertes superposées du logo deviennent les couches d'un chantier : on les voit s'empiler à l'intro, puis la maison se remplit couche par couche, du gros œuvre au parachèvement. Clair, net, lumineux comme les photos du client.</p>
+    <div class="sw">
+      <div style="background:#F3F0E8"><b>Chaux</b>#F3F0E8<br>fond dominant</div>
+      <div style="background:#fff"><b>Blanc</b>#FFFFFF<br>cartes, bandes</div>
+      <div style="background:#1F3A26;color:#F3F0E8"><b>Forêt</b>#1F3A26<br>méthode, appel, pied</div>
+      <div style="background:#2F6B1F;color:#fff"><b>Vert chantier</b>#2F6B1F<br>boutons 6,5:1</div>
+      <div style="background:#9BCB4B"><b>Pousse</b>#9BCB4B<br>sur forêt 6,5:1</div>
+    </div>
+    <dl>
+      <dt>Polices</dt><dd><span style="font-family:Archivo;font-stretch:112%;font-weight:200">ARCHIVO FIN</span> + <span style="font-family:Archivo;font-stretch:112%;font-weight:800">GRAS</span> pour les titres (un mot fin, un mot gras en vert, comme RENOVA·TECH) ; Instrument Sans pour le texte.</dd>
+      <dt>Intro</dt><dd>Les trois maisons montent et s'empilent, le nom s'écrit, la maison de devant s'ouvre sur la photo du chantier (2,3 s).</dd>
+      <dt>Effets propres</dt><dd>« couches » (maisons du logo), « chantier » (maison qui se remplit au défilement, une vraie photo par couche), « mission » (composer une mission complète ou partielle), « carte-chantiers » (les quatre chantiers autour de Bruxelles).</dd>
+      <dt>Niveau visé</dt><dd>Dépannage 60 et Nolanis : clair, grandes photos, un outil utile.</dd>
+    </dl>
+    <ol>
+      <li>Ouverture : photo dans la maison du logo, titre, devis</li>
+      <li>Ce que nous faisons : rénovation, extension, nouvelle construction</li>
+      <li>Le chantier couche par couche (scène épinglée)</li>
+      <li>Réalisations : Kortenberg, Villers, Thorembais, Gembloux, en grand</li>
+      <li>Avec votre architecte : qui fait quoi</li>
+      <li>Vu dans « Une Brique dans le Ventre » (RTBF)</li>
+      <li>Votre mission, complète ou partielle → devis prérempli</li>
+      <li>Appel final : téléphone, WhatsApp, formulaire</li>
+    </ol>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="dir">
+  <div class="ecran B" aria-label="Premier écran, direction B">
+    <div class="nav"><span><b>RENOVA</b>TECH</span><span>Réalisations · Savoir-faire · L'entreprise · <i>Demander un devis</i></span></div>
+    <div class="half">
+      <img src="img/accueil-2.webp" alt="">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="#EEF0EC" stroke-width=".35"><path d="M8 88V44L30 14H48V88M8 44H48M14 52h12v12H14zM30 52h12v12H30zM8 88h40"/><path d="M4 94h44" stroke-dasharray="1.2 1"/><text x="10" y="98" fill="#EEF0EC" stroke="none" font-size="3">élévation · façade arrière</text></svg>
+    </div>
+    <div class="t">Vos plans,<br><em>notre chantier.</em></div>
+    <div class="s">Le dessin de votre architecte devient une maison, du gros œuvre au parachèvement.</div>
+    <span class="btn">Parler de votre projet</span>
+  </div>
+  <div>
+    <span class="tag">B</span>
+    <h2>Du plan au chantier</h2>
+    <p class="lead">Le partenariat avec l'architecte au centre : le trait de l'élévation se dessine, puis la vraie photo prend sa place. Ardoise et papier calque alternés, accent cèdre tiré du bardage rouge de Villers.</p>
+    <div class="sw">
+      <div style="background:#EEF0EC"><b>Calque</b>#EEF0EC<br>fond dominant</div>
+      <div style="background:#22282C;color:#EEF0EC"><b>Ardoise</b>#22282C<br>ouvertures, appel</div>
+      <div style="background:#A84A26;color:#fff"><b>Cèdre</b>#A84A26<br>boutons 5,7:1</div>
+      <div style="background:#22282C;color:#E07A4A"><b>Cuivre</b>#E07A4A<br>sur ardoise 5:1</div>
+      <div style="background:#9BCB4B"><b>Vert logo</b><br>logo seulement</div>
+    </div>
+    <dl>
+      <dt>Polices</dt><dd><span style="font-family:Fraunces">Fraunces</span>, un mot en <em style="font-family:Fraunces">italique</em> par titre ; Instrument Sans pour le texte.</dd>
+      <dt>Intro</dt><dd>Une élévation de maison se trace au trait sur l'ardoise, la photo se découvre derrière le trait.</dd>
+      <dt>Effets propres</dt><dd>« trait-photo » (dessin qui devient photo), « cotes » (lignes de cote qui se posent sur les réalisations), « trio » (vous, votre architecte, Renovatech reliés).</dd>
+      <dt>Niveau visé</dt><dd>Agence AE pour l'harmonie clair et sombre, sans son idée.</dd>
+    </dl>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="dir">
+  <div class="ecran C" aria-label="Premier écran, direction C">
+    <div class="nav"><span><b>RENOVA</b>TECH</span><span>Réalisations · Savoir-faire · <i>Devis</i></span></div>
+    <img class="ph" src="img/accueil-2.webp" alt="">
+    <div class="cart"><div class="t">Entreprise générale en bâtiment</div><div class="row"><span>Rénovation</span><span>Extension</span><span>Bruxelles</span></div></div>
+  </div>
+  <div>
+    <span class="tag">C</span>
+    <h2>Le cartouche</h2>
+    <p class="lead">Plus brut et graphique : la photo en plein cadre, et le cartouche des plans de chantier (le petit tableau en bas d'un plan) comme composant de tout le site : lieu, travaux, mission. Blanc, noir, vert vif du logo.</p>
+    <div class="sw">
+      <div style="background:#fff"><b>Blanc</b>#FFFFFF<br>fond dominant</div>
+      <div style="background:#D9D6CF"><b>Béton</b>#D9D6CF<br>bandes</div>
+      <div style="background:#141614;color:#fff"><b>Noir</b>#141614<br>en-tête, appel</div>
+      <div style="background:#88B818"><b>Vert vif</b>#88B818<br>accent, texte noir</div>
+    </div>
+    <dl>
+      <dt>Polices</dt><dd><span style="font-family:Archivo;font-stretch:125%;font-weight:800">ARCHIVO EXTRA-LARGE</span> en capitales ; Instrument Sans.</dd>
+      <dt>Effets propres</dt><dd>« cartouche » (le tableau se remplit au défilement), « typo-chantier » (mots géants qui filent), « carte-chantiers ».</dd>
+    </dl>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <ul class="note">
+  <li>Photos assez belles pour aller en grand : maison bois et solaire, villa blanche à colombages. Bardage rouge et charpente en moyen ; chauffage, coursive et visuel RTBF en vignettes. Photo de banque d'images Wix écartée.</li>
+  <li>Les images générées (Grok) compléteront les ouvertures des pages intérieures : matières, gestes de chantier, plans sur une table, jamais une fausse réalisation.</li>
+ </ul>
+</section>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+  { "id": "kortenberg", "lieu": "Kortenberg", "type": "Rénovation complète", "image": "kortenberg", "cadrage": "57% 50%", "lat": 50.8833, "lon": 4.5433, "couches": ["gros-oeuvre", "toiture", "isolation", "techniques", "parachevement"] },
+  { "id": "villers", "lieu": "Villers", "type": "Nouvelle construction", "image": "villers", "cadrage": "50% 48%", "lat": 50.5856, "lon": 4.5300, "couches": ["gros-oeuvre", "toiture"] },
+  { "id": "thorembais", "lieu": "Thorembais", "type": "Chauffage et sanitaires", "image": "thorembais", "cadrage": "55% 45%", "lat": 50.6225, "lon": 4.7686, "couches": ["techniques"] },
+  { "id": "gembloux", "lieu": "Gembloux", "type": "Isolation et toiture", "image": "gembloux", "cadrage": "52% 40%", "lat": 50.5614, "lon": 4.6917, "couches": ["toiture", "isolation"] }
+]
