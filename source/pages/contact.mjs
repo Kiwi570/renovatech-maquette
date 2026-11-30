@@ -41,6 +41,13 @@ export default (c) => {
         <div class="devis-etapes">
           <fieldset class="devis-etape actif">
             <legend>${c.t('contact.etape')} 1 ${c.t('contact.sur')} 4 · ${c.t('contact.etape1')}</legend>
+            <div class="champ" role="radiogroup" aria-label="${c.s('contact.profil')}">
+              <span class="champ-titre">${c.t('contact.profil')}</span>
+              <div class="choix-rangee">
+                <label class="pastille"><input type="radio" name="profil" value="particulier" checked><span>${c.t('contact.profilParticulier')}</span></label>
+                <label class="pastille"><input type="radio" name="profil" value="architecte"><span>${c.t('contact.profilArchitecte')}</span></label>
+              </div>
+            </div>
             <div class="champ" role="radiogroup" aria-label="${c.s('contact.type')}">
               <span class="champ-titre">${c.t('contact.type')}</span>
               <div class="choix-rangee">
@@ -98,6 +105,7 @@ export default (c) => {
         ${schemaMaison({ label: c.s('contact.recap') })}
         <h3>${c.t('contact.recap')}</h3>
         <dl>
+          <div><dt>${c.t('contact.profil')}</dt><dd data-recap-profil>${c.t('contact.profilParticulier')}</dd></div>
           <div><dt>${c.t('contact.type')}</dt><dd data-recap-type>${c.t('projets.renovation')}</dd></div>
           <div><dt>${c.t('contact.postes')}</dt><dd data-recap-postes>${c.t('accueil.mission.complete')}</dd></div>
           <div><dt>${c.t('contact.commune')}</dt><dd data-recap-lieu>${c.t('contact.recapVide')}</dd></div>

@@ -9,8 +9,10 @@
   ],
   "effets": [
     "maison-ouverture",
-    "chantier",
+    "eclatee",
     "mission",
+    "trio",
+    "boucles",
     "couches",
     "carte-chantiers",
     "maison-plein",

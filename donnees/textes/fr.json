@@ -84,7 +84,9 @@
       "action": "Demander un devis",
       "secondaire": "Voir nos réalisations",
       "info": "Téléphone et WhatsApp",
-      "alt": "Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche"
+      "alt": "Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche",
+      "aideSouris": "Bougez la souris : la maison se tourne vers vous",
+      "aideDoigt": "Faites glisser la maison du doigt"
     },
     "chantiers": {
       "surtitre": "Nos réalisations",
@@ -114,14 +116,16 @@
       "nous": "Renovatech",
       "nousTexte": "La réalisation, du gros œuvre au parachèvement.",
       "citation": "« Votre partenaire de confiance pour réaliser vos projets de rénovation avec votre architecte. »",
-      "lien": "Découvrir l'entreprise"
+      "lien": "Vous êtes architecte ? Travaillons ensemble"
     },
     "media": {
       "surtitre": "À la télévision",
       "titre": "Vu dans « Une Brique dans le Ventre »",
       "texte": "Deux projets de Renovatech ont été sélectionnés pour l'émission de la RTBF consacrée à la rénovation.",
       "lien": "L'article de la RTBF lié à notre dernier projet",
-      "ruban": "Rénovation · Extension · Nouvelle construction · Gros œuvre · Parachèvement ·"
+      "ruban": "Rénovation · Extension · Nouvelle construction · Gros œuvre · Parachèvement ·",
+      "badge": "Vu dans « Une Brique dans le Ventre »",
+      "lienCourt": "L'article de la RTBF"
     },
     "mission": {
       "surtitre": "Votre projet",
@@ -158,11 +162,13 @@
     "thorembaisNote": "Boucles du chauffage par le sol, posées avant la chape.",
     "galerieTitreFin": "Sur nos",
     "galerieTitreGras": "chantiers",
-    "galerieTexte": "Touchez une photo pour l'agrandir. Chaque photo a son propre lien.",
+    "galerieTexte": "Les autres photos prises sur nos chantiers. Touchez une photo pour l'agrandir ; chaque photo a son propre lien.",
     "ouvrir": "Agrandir la photo",
     "precedente": "Photo précédente",
     "suivante": "Photo suivante",
-    "visionneuse": "Visionneuse de photos"
+    "visionneuse": "Visionneuse de photos",
+    "choisir": "Touchez un chantier sur la carte",
+    "apercuLien": "Voir le chantier"
   },
   "savoir": {
     "surtitre": "Savoir-faire",
@@ -219,7 +225,10 @@
     "etape2": "Vous nous confiez tout le chantier, ou les postes que vous choisissez.",
     "etape3": "Renovatech réalise les travaux en suivant les plans de votre architecte.",
     "reseauxTitre": "Suivez nos chantiers",
-    "reseauxTexte": "Photos et nouvelles des chantiers sur nos réseaux."
+    "reseauxTexte": "Photos et nouvelles des chantiers sur nos réseaux.",
+    "architectesTitre": "Vous êtes architecte ?",
+    "architectesTexte": "Renovatech réalise les projets que vous concevez, en mission complète ou partielle, en suivant vos plans.",
+    "architectesAction": "Proposer un projet"
   },
   "contact": {
     "surtitre": "Contact",
@@ -266,7 +275,10 @@
     "coordonneesTitre": "Coordonnées",
     "societe": "Renovatech SPRL",
     "gerant": "Quentin Royen, gérant",
-    "alt": "Rangée de maisons de ville en briques rouges après la pluie"
+    "alt": "Rangée de maisons de ville en briques rouges après la pluie",
+    "profil": "Vous êtes",
+    "profilParticulier": "Particulier",
+    "profilArchitecte": "Architecte"
   },
   "introuvable": {
     "titreFin": "Cette pièce",

@@ -1,7 +1,7 @@
 /* Renovatech · effets propres au client. Le socle gère l'ouverture, le voile, l'en-tête, le défilement
    et la bibliothèque d'effets (posés par attributs dans les pages).
    Effets du plan (data-effet) : maison-ouverture, chantier, mission, couches, carte-chantiers, maison-plein, numero. */
-import { demarrer, versObjet, partir, quand } from './socle/index.js?v=1';
+import { demarrer, versObjet, partir, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -15,46 +15,108 @@ function allumer(svg, ids) {
   $$('[data-couche]', svg).forEach((g) => g.classList.toggle('allume', ids.includes(g.dataset.couche)));
 }
 
-/* ---------- Accueil : la maison s'ouvre au défilement (traces du logo qui s'écartent). ---------- */
+/* ---------- Accueil : la maison d'ouverture, au défilement et à la main (effet « maison-ouverture »).
+   Le logo montre une maison qui se tourne vers vous en laissant des traces : ici, la maison se tourne vers le pointeur
+   (ou vers le doigt qui la fait glisser) et ses traces s'écartent en éventail. Lissage par le temps (quickTo). */
+let inviterMaison = null;
 function maisonOuverture() {
   const bloc = $('[data-effet="maison-ouverture"]');
-  if (!bloc || !gsap || !ST) return;
+  if (!bloc || !gsap) return;
   const sec = bloc.closest('section');
-  gsap.fromTo(bloc, { y: 0 }, { y: () => Math.min(90, innerHeight * 0.1), ease: 'none', immediateRender: false, scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
-  $$('.trace', bloc).forEach((t, i) => {
-    gsap.fromTo(t, { xPercent: 0 }, { xPercent: -(3 - i) * 5, ease: 'none', immediateRender: false, scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom top', scrub: true } });
+  const cadre = $('.ouv-cadre', bloc);
+  const tr = $$('.trace', bloc);
+  if (ST) gsap.fromTo(bloc, { y: 0 }, { y: () => Math.min(90, innerHeight * 0.1), ease: 'none', immediateRender: false, scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
+  gsap.set(cadre, { transformPerspective: 1100 });
+  const rot = gsap.quickTo(cadre, 'rotationY', { duration: 0.7, ease: 'power3.out' });
+  const sx = tr.map((t, i) => gsap.quickTo(t, 'x', { duration: 0.5 + i * 0.15, ease: 'power3.out' }));
+  let boite = null;
+  const tourner = (v) => { /* v de -1 (à gauche) à 1 (à droite) */
+    rot(v * 16);
+    sx.forEach((q, i) => q(-(3 - i) * Math.max(0, v + 0.35) * 26));
+  };
+  const mesurer = () => { boite = sec.getBoundingClientRect(); };
+  sec.addEventListener('pointerenter', mesurer);
+  sec.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse' || !boite) return;
+    tourner(Math.max(-1, Math.min(1, ((e.clientX - boite.left) / boite.width - 0.5) * 2)));
   });
+  sec.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') tourner(0); });
+  /* Au doigt : glisser sur la maison la fait tourner, puis elle revient. */
+  let x0 = null, larg = 1;
+  bloc.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; larg = bloc.getBoundingClientRect().width || 1; }, { passive: true });
+  bloc.addEventListener('touchmove', (e) => { if (x0 === null) return; tourner(Math.max(-1, Math.min(1, (e.touches[0].clientX - x0) / larg * 2))); }, { passive: true });
+  bloc.addEventListener('touchend', () => { x0 = null; tourner(0); });
+  /* Juste après l'intro, la maison se tourne une fois toute seule : elle invite au geste. */
+  inviterMaison = () => {
+    const p = { v: 0 };
+    gsap.timeline().to(p, { v: 1, duration: 0.7, ease: 'sine.inOut', onUpdate: () => tourner(p.v) }).to(p, { v: -0.5, duration: 0.7, ease: 'sine.inOut', onUpdate: () => tourner(p.v) }).to(p, { v: 0, duration: 0.6, ease: 'sine.out', onUpdate: () => tourner(p.v) });
+  };
 }
 
-/* ---------- Accueil : le chantier couche par couche (cadre collant). ---------- */
-function chantier() {
+/* ---------- Accueil : la maison éclatée (effet « eclatee »). Une plaque par couche, dans la forme de la maison ;
+   chaque couche posée laisse une trace, comme dans le logo. Ordinateur : cadre collant piloté par le défilement.
+   Tablette et téléphone : les couches se suivent en colonne. ---------- */
+function eclatee() {
   const sec = $('.couches');
   if (!sec || !gsap || !ST) return;
-  const schema = $('.couches-schema', sec);
-  const svg = $('svg', schema);
-  const etapes = $$('[data-etape]', sec);
-  const cartes = $$('[data-couche-carte]', sec);
-  schema.dataset.effet = 'chantier';
+  const couches = $$('.couche', sec);
+  const plaques = couches.map((li) => $('.plaque', li));
+  const bloc = $('[data-effet="eclatee"]', sec);
+  const tr = $$('.trace', bloc);
   let courant = -1;
-  const poser = (i) => {
+  const poser = (i, anime = true) => {
     if (i === courant) return;
+    const avant = courant;
     courant = i;
-    allumer(svg, COUCHES.slice(0, i + 1));
-    etapes.forEach((e, k) => e.classList.toggle('actif', k === i));
-    cartes.forEach((c, k) => c.classList.toggle('visible', k === i));
+    couches.forEach((li, k) => li.classList.toggle('actif', k === i));
+    tr.forEach((t, k) => t.classList.toggle('posee', k < Math.min(3, i)));
+    plaques.forEach((p, k) => { if (k !== i && k !== avant) p.classList.remove('visible'); });
+    const p = plaques.at(i);
+    p.classList.add('visible');
+    if (anime && avant >= 0) {
+      gsap.fromTo(p, { xPercent: avant < i ? 14 : -14, rotationY: avant < i ? -26 : 26, transformPerspective: 1000 }, { xPercent: 0, rotationY: 0, duration: 0.6, ease: 'power3.out', overwrite: true,
+        onComplete: () => { if (courant === i && avant >= 0) plaques.at(avant).classList.remove('visible'); } });
+    } else if (avant >= 0) plaques.at(avant).classList.remove('visible');
   };
   const mm = gsap.matchMedia();
   mm.add('(min-width: 901px)', () => {
-    poser(0);
-    const st = ST.create({ trigger: sec, start: 'top top', end: 'bottom bottom', onUpdate: (s) => poser(Math.min(4, Math.floor(s.progress * 5.001))), onRefresh: (s) => poser(Math.min(4, Math.floor(s.progress * 5.001))) });
-    const tw = gsap.fromTo(schema, { y: 26, scale: 0.94 }, { y: -18, scale: 1, ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: true } });
-    return () => { st.kill(); tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); courant = -1; };
+    sec.classList.add('eclatee-active');
+    poser(0, false);
+    const st = ST.create({ trigger: sec, start: 'top top', end: 'bottom bottom', onUpdate: (s) => poser(Math.min(4, Math.floor(s.progress * 5.001))), onRefresh: (s) => poser(Math.min(4, Math.floor(s.progress * 5.001)), false) });
+    const tw = gsap.fromTo(bloc, { y: 24 }, { y: -16, ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: true } });
+    return () => { st.kill(); tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); sec.classList.remove('eclatee-active'); courant = -1; plaques.forEach((p) => { p.classList.remove('visible'); gsap.set(p, { clearProps: 'transform' }); }); };
   });
   mm.add('(max-width: 900px)', () => {
-    cartes.forEach((c) => c.classList.add('visible'));
-    const st = ST.create({ trigger: schema, start: 'top 85%', end: 'bottom 25%', onUpdate: (s) => { const i = Math.min(4, Math.floor(s.progress * 5.001)); if (i !== courant) { courant = i; allumer(svg, COUCHES.slice(0, i + 1)); } } });
-    const tw = gsap.fromTo(schema, { y: 30 }, { y: -10, ease: 'none', scrollTrigger: { trigger: schema, start: 'top bottom', end: 'bottom top', scrub: true } });
-    return () => { st.kill(); tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); courant = -1; };
+    const tws = plaques.map((p) => gsap.fromTo(p, { y: 34 }, { y: 0, ease: 'none', scrollTrigger: { trigger: p, start: 'top bottom', end: 'center 60%', scrub: true } }));
+    return () => tws.forEach((tw) => { tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); });
+  });
+}
+
+/* ---------- Accueil : vous, votre architecte, Renovatech (effet « trio »). Trois maisons écartées qui se superposent
+   au défilement, comme le logo ; toucher une maison met son rôle en avant. ---------- */
+function trio() {
+  const t = $('[data-trio]');
+  if (!t) return;
+  const maisons = $$('[data-trio-choix]', t), roles = $$('[data-trio-role]', t);
+  const choisir = (k) => {
+    maisons.forEach((m, j) => { m.setAttribute('aria-pressed', String(j === k)); m.classList.toggle('actif', j === k); });
+    roles.forEach((r, j) => r.classList.toggle('actif', j === k));
+  };
+  maisons.forEach((m, k) => m.addEventListener('click', () => choisir(k)));
+  if (!gsap || !ST) return;
+  const bloc = $('[data-effet="trio"]', t);
+  const tl = gsap.timeline({ scrollTrigger: { trigger: bloc, start: 'top 85%', end: 'center 45%', scrub: true } });
+  tl.fromTo(bloc, { y: 30 }, { y: 0, ease: 'none', duration: 1 }, 0);
+  maisons.forEach((m, k) => tl.fromTo(m, { xPercent: (k - 1) * 22 }, { xPercent: 0, ease: 'power2.out', duration: 1 }, 0));
+}
+
+/* ---------- Accueil : le tracé du chauffage par le sol de Thorembais se dessine une fois (effet « boucles »). ---------- */
+function boucles() {
+  if (!gsap || !ST) return;
+  $$('[data-effet="boucles"]').forEach((f) => {
+    const p = $('path', f);
+    gsap.fromTo(f, { y: 14 }, { y: -6, ease: 'none', scrollTrigger: { trigger: f, start: 'top bottom', end: 'bottom top', scrub: true } });
+    ST.create({ trigger: f, start: 'top 85%', once: true, onEnter: () => gsap.fromTo(p, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut' }) });
   });
 }
 
@@ -115,6 +177,18 @@ function carteChantiers() {
 }
 function carteFinale() {
   if (gsap) { gsap.set('.carte-route', { strokeDasharray: '14 16', strokeDashoffset: 0 }); gsap.set('.carte-lieu', { scale: 1, opacity: 1 }); }
+}
+
+/* ---------- Réalisations : le chantier lu s'allume sur la carte (point, trajet, nom). ---------- */
+function carteSuivi() {
+  const chap = $$('[data-chantier]');
+  if (!chap.length || !ST) return;
+  const choisir = (id) => {
+    $$('[data-point]').forEach((g) => g.classList.toggle('actif', g.dataset.point === id));
+    $$('[data-route]').forEach((r) => r.classList.toggle('actif', r.dataset.route === id));
+    $$('[data-carte-lien]').forEach((a) => a.classList.toggle('actif', a.dataset.carteLien === id));
+  };
+  chap.forEach((li) => ST.create({ trigger: li, start: 'top 60%', end: 'bottom 60%', onToggle: (st) => { if (st.isActive) choisir(li.dataset.chantier); }, onRefresh: (st) => { if (st.isActive) choisir(li.dataset.chantier); } }));
 }
 
 /* ---------- Savoir-faire : l'image s'ouvre depuis la maison jusqu'au plein cadre. ---------- */
@@ -206,6 +280,8 @@ function devis() {
     const archi = $('input[name="architecte"]:checked', f);
     const delai = $('#d-delai', f);
     const set = (k, v) => { const d = $(`[data-recap-${k}]`, recap); if (d) d.textContent = v || vide; };
+    const profil = $('input[name="profil"]:checked', f);
+    set('profil', profil && profil.nextElementSibling.textContent.trim());
     set('type', type && type.nextElementSibling.textContent.trim());
     set('postes', postes.length === cases.length ? 'Mission complète' : postes.map((c) => c.nextElementSibling.textContent.trim()).join(', '));
     set('lieu', lieu);
@@ -269,6 +345,8 @@ function entreeHero(tl, t0) {
   /* La photo d'ouverture se resserre lentement après l'intro (hors timeline : l'intro reste sous 3 s). */
   const photo = $('.ouv-media img');
   if (photo) tl.call(() => gsap.fromTo(photo, { scale: 1.07 }, { scale: 1, duration: 6, ease: 'power1.out' }), null, t0);
+  if (inviterMaison) tl.call(() => inviterMaison(), null, t0 + 0.7);
+  if ($('.ouv-aide')) tl.set('.ouv-aide', { opacity: 1 }, t0 + 1);
   if (entreeCarte) entreeCarte(tl, t0);
   if (entreePlein) entreePlein(tl, t0 - 0.05);
   if (entreeNumero) entreeNumero(tl, t0 + 0.1);
@@ -277,10 +355,13 @@ function entreeHero(tl, t0) {
 demarrer({
   preparer() {
     maisonOuverture();
-    chantier();
+    eclatee();
+    trio();
+    boucles();
     mission();
     couches();
     entreeCarte = carteChantiers();
+    carteSuivi();
     entreePlein = maisonPlein();
     entreeNumero = numero();
     visionneuse();
@@ -309,6 +390,8 @@ demarrer({
     gsap.set('.trace', { opacity: 1, xPercent: 0 });
     gsap.set('.ouv-entree', { y: 0, opacity: 1 });
     gsap.set('.ouv-media img', { scale: 1 });
+    gsap.set('[data-effet="boucles"] path', { strokeDashoffset: 0 });
+    gsap.set('.ouv-aide', { opacity: 1 });
     gsap.set('[data-effet="numero"] span', { yPercent: 0, opacity: 1 });
     gsap.set('[data-effet="maison-plein"]', { clipPath: 'polygon(50% -30%, 130% 0%, 130% 100%, -30% 100%, -30% 0%)' });
     carteFinale();

@@ -1,31 +1,25 @@
 # Rapport d’audit
 
-Projet : `renovatech-maquette` · 30/11/2026 15:15:06 · 1 min · 1 page(s) · audit standard ciblé sur / (étapes : fichiers, mesures, ecran, mouvement)
+Projet : `renovatech-maquette` · 30/11/2026 16:26:07 · 0 min · 1 page(s) · audit standard ciblé sur / (étapes : fichiers, mesures)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261130-141406-standard-cible-partiel` · version ?v=1
+- Passe : `20261130-152541-standard-cible-partiel` · version ?v=2
 - Échecs : **0**
-- À regarder : **1**
+- À regarder : **2**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (11), balayage (1), mouvement (2), effets du plan (7), souris immobile (1)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (11), balayage (1)
 
-## Passes de cette version (?v=1)
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261126-133958-rapide-cible | rapide | / | toutes | 11 | 13 | 1 | échecs |
-| 20261126-134517-rapide-cible | rapide | /realisations,/savoir-faire,/entreprise,/contact,/ | toutes | 22 | 8 | 1 | échecs |
-| 20261126-141217-standard | standard | toutes | toutes | 10 | 7 | 1 | échecs |
-| 20261126-142958-standard-cible-partiel | standard | /realisations,/savoir-faire | fichiers, mesures | 0 | 2 | 0 | complet |
-| 20261126-143049-complet-partiel | complet | toutes | mesures, ecran | 6 | 4 | 0 | échecs |
-| 20261126-143732-complet-cible-partiel | complet | /,/404,/entreprise,/savoir-faire | fichiers, mesures | 1 | 4 | 0 | échecs |
-| 20261126-144120-complet-cible-partiel | complet | /entreprise | fichiers, mesures | 0 | 3 | 0 | complet |
-| 20261130-135625-standard | standard | toutes | toutes | 1 | 7 | 1 | échecs |
-| **20261130-141406-standard-cible-partiel** (celle-ci) | standard | / | fichiers, mesures, ecran, mouvement | 0 | 1 | 0 | complet |
+| 20261130-145450-standard | standard | toutes | toutes | 23 | 7 | 2 | échecs |
+| 20261130-151337-standard-partiel | standard | toutes | fichiers, mesures, mouvement, parcours, ecran, fluidite | 7 | 6 | 0 | échecs |
+| **20261130-152541-standard-cible-partiel** (celle-ci) | standard | / | fichiers, mesures | 0 | 2 | 0 | complet |
 
 ## Échecs
 
@@ -37,6 +31,10 @@ Aucun.
 
 - **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
+### journal du projet (1)
+
+- **journal du projet** — aucune entrée pour la version 2 de donnees/site.json
+
 ## Non lancé
 
 Tout a été lancé.
@@ -44,12 +42,9 @@ Tout a été lancé.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=1
-- Journal v1 : 5 étape(s) notée(s), 46 min de travail pour 115 min de budget, 3 min d’attente de l’utilisateur.
-- Journal : « aperçu de l'accueil en films » 8 min pour 5 prévues.
+- Numéro de version des fichiers : ?v=2
 - Audit standard : étapes lourdes sur /.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
-- Tient dans l'écran / : aucune section épinglée ou plein écran.
 
 ## Fichiers
 

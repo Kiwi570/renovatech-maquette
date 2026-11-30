@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F3F0E8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -140,6 +140,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="devis-etapes">
           <fieldset class="devis-etape actif">
             <legend>Étape 1 sur 4 · Votre projet</legend>
+            <div class="champ" role="radiogroup" aria-label="Vous êtes">
+              <span class="champ-titre">Vous êtes</span>
+              <div class="choix-rangee">
+                <label class="pastille"><input type="radio" name="profil" value="particulier" checked><span>Particulier</span></label>
+                <label class="pastille"><input type="radio" name="profil" value="architecte"><span>Architecte</span></label>
+              </div>
+            </div>
             <div class="champ" role="radiogroup" aria-label="Type de projet">
               <span class="champ-titre">Type de projet</span>
               <div class="choix-rangee">
@@ -204,6 +211,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </svg>
         <h3>Votre demande</h3>
         <dl>
+          <div><dt>Vous êtes</dt><dd data-recap-profil>Particulier</dd></div>
           <div><dt>Type de projet</dt><dd data-recap-type>Rénovation</dd></div>
           <div><dt>Postes à nous confier</dt><dd data-recap-postes>Mission complète</dd></div>
           <div><dt>Commune du chantier</dt><dd data-recap-lieu>à préciser</dd></div>
@@ -252,7 +260,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+32476247158">Appeler</a>
-  <a class="bouton bouton--contour" href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a>
   <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
 </div>
 </body>

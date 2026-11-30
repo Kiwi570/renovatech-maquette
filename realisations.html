@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F3F0E8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -107,9 +107,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <svg class="marque menu-marque" viewBox="-4 -4 368 762" aria-hidden="true" focusable="false"><path class="marque-maison marque-maison--1" d="M77 0 L155 173 L155 753 L0 466 L0 164 Z" fill="var(--pousse)" fill-opacity="0.16"/><path class="marque-maison marque-maison--2" d="M128 0 L230 168 L230 638 L26 466 L26 164 Z" fill="var(--pousse)" fill-opacity="0.34"/><path class="marque-maison marque-maison--3" d="M177 0 L300 173 L300 531 L53 466 L53 164 Z" fill="var(--pousse)" fill-opacity="0.6"/><path class="marque-maison marque-maison--4" d="M222 0 L360 158 L360 466 L80 466 L80 158 Z" fill="var(--pousse)" fill-opacity="1"/></svg>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="ouv-page ouv-carte" id="debut">
-  <div class="conteneur ouv-carte-grille">
-    <div>
+<section class="rc" id="debut">
+  <div class="conteneur rc-grille">
+    <div class="rc-tete ouv-page">
       <p class="surtitre ouv-entree">Réalisations</p>
       <h1 class="titre " data-anime="lignes"><span class="t-fin">Nos</span> <span class="t-gras">réalisations</span></h1>
       <p class="ouv-page-texte" data-anime>Quatre chantiers entre Kortenberg et Gembloux, et les photos prises sur nos chantiers.</p>
@@ -118,107 +118,95 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <span class="info-cle" data-info-cle>Basée à Bruxelles (1200)</span>
       </p>
     </div>
-    <figure class="carte-chantiers" data-effet="carte-chantiers" data-iris-centre data-visuel>
-      <div class="carte-boite">
-        <svg viewBox="0 0 1000 1000" role="img" aria-label="Carte des quatre chantiers et du siège de Renovatech à Bruxelles">
-          <g aria-hidden="true"><path class="carte-grille-l" d="M100 40 V960 M40 100 H960"/><path class="carte-grille-l" d="M300 40 V960 M40 300 H960"/><path class="carte-grille-l" d="M500 40 V960 M40 500 H960"/><path class="carte-grille-l" d="M700 40 V960 M40 700 H960"/><path class="carte-grille-l" d="M900 40 V960 M40 900 H960"/></g>
-          <path class="carte-route" pathLength="1000" d="M150 206 L317 120"/><path class="carte-route" pathLength="1000" d="M150 206 L298 814"/><path class="carte-route" pathLength="1000" d="M150 206 L650 728"/><path class="carte-route" pathLength="1000" d="M150 206 L536 870"/>
-          <g class="carte-lieu" data-repere><circle class="carte-halo" cx="150" cy="206" r="24"/><path class="carte-point carte-point--siege" d="M150 188 L164 200 L164 220 L136 220 L136 200 Z"/></g>
-          <g class="carte-lieu" data-repere><circle class="carte-halo" cx="317" cy="120" r="20"/><circle class="carte-point" cx="317" cy="120" r="9"/></g><g class="carte-lieu" data-repere><circle class="carte-halo" cx="298" cy="814" r="20"/><circle class="carte-point" cx="298" cy="814" r="9"/></g><g class="carte-lieu" data-repere><circle class="carte-halo" cx="650" cy="728" r="20"/><circle class="carte-point" cx="650" cy="728" r="9"/></g><g class="carte-lieu" data-repere><circle class="carte-halo" cx="536" cy="870" r="20"/><circle class="carte-point" cx="536" cy="870" r="9"/></g>
-          <g aria-hidden="true"><path class="carte-echelle" d="M740 70 H950 M740 60 V80 M950 60 V80"/></g>
-        </svg>
-        <p class="carte-etiquette carte-lieu" style="left:15.0%;top:23.6%"><strong>Bruxelles, siège</strong></p>
-        <p class="carte-etiquette carte-lieu" style="left:35.3%;top:9.8%"><strong>Kortenberg</strong></p><p class="carte-etiquette carte-lieu" style="right:73.8%;top:79.2%"><strong>Villers</strong></p><p class="carte-etiquette carte-lieu" style="left:68.6%;top:70.6%"><strong>Thorembais</strong></p><p class="carte-etiquette carte-lieu" style="left:57.2%;top:84.8%"><strong>Gembloux</strong></p>
-        <p class="carte-etiquette carte-echelle-texte" style="left:84.5%;top:8.6%" aria-hidden="true">10 km</p>
-      </div>
-      <figcaption class="carte-note">Carte schématique : positions des communes, échelle approximative.</figcaption>
-    </figure>
-  </div>
-</section>
-<section class="chapitre" id="kortenberg">
-  <div class="conteneur chapitre-grille">
-    <div class="chapitre-media-bloc">
-      <figure class="media chapitre-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:57% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/kortenberg-mobile-640.webp 640w, /assets/images/kortenberg-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 58vw">
-    <img src="/assets/images/kortenberg-1600.webp" srcset="/assets/images/kortenberg-1024.webp 1024w, /assets/images/kortenberg-1168.webp 1168w, /assets/images/kortenberg-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" alt="Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin" width="1600" height="1066" loading="lazy" decoding="async">
+    <div class="rc-carte">
+      <figure class="carte-chantiers" data-effet="carte-chantiers" data-iris-centre data-visuel>
+        <div class="carte-boite">
+          <svg viewBox="0 0 1000 1000" role="img" aria-label="Carte des quatre chantiers et du siège de Renovatech à Bruxelles">
+            <g aria-hidden="true"><path class="carte-grille-l" d="M100 40 V960 M40 100 H960"/><path class="carte-grille-l" d="M300 40 V960 M40 300 H960"/><path class="carte-grille-l" d="M500 40 V960 M40 500 H960"/><path class="carte-grille-l" d="M700 40 V960 M40 700 H960"/><path class="carte-grille-l" d="M900 40 V960 M40 900 H960"/></g>
+            <path class="carte-route" data-route="kortenberg" pathLength="1000" d="M150 206 L317 120"/><path class="carte-route" data-route="villers" pathLength="1000" d="M150 206 L298 814"/><path class="carte-route" data-route="thorembais" pathLength="1000" d="M150 206 L650 728"/><path class="carte-route" data-route="gembloux" pathLength="1000" d="M150 206 L536 870"/>
+            <g class="carte-lieu" data-repere><circle class="carte-halo" cx="150" cy="206" r="24"/><path class="carte-point carte-point--siege" d="M150 188 L164 200 L164 220 L136 220 L136 200 Z"/></g>
+            <g class="carte-lieu" data-point="kortenberg" data-repere><circle class="carte-halo" cx="317" cy="120" r="22"/><circle class="carte-point" cx="317" cy="120" r="10"/></g><g class="carte-lieu" data-point="villers" data-repere><circle class="carte-halo" cx="298" cy="814" r="22"/><circle class="carte-point" cx="298" cy="814" r="10"/></g><g class="carte-lieu" data-point="thorembais" data-repere><circle class="carte-halo" cx="650" cy="728" r="22"/><circle class="carte-point" cx="650" cy="728" r="10"/></g><g class="carte-lieu" data-point="gembloux" data-repere><circle class="carte-halo" cx="536" cy="870" r="22"/><circle class="carte-point" cx="536" cy="870" r="10"/></g>
+            <g aria-hidden="true"><path class="carte-echelle" d="M740 70 H950 M740 60 V80 M950 60 V80"/></g>
+          </svg>
+          <p class="carte-etiquette carte-lieu" style="left:15.0%;top:23.6%"><strong>Bruxelles, siège</strong></p>
+          <a class="carte-etiquette carte-lieu carte-lien" href="#kortenberg" data-carte-lien="kortenberg" style="left:34.7%;top:12.0%"><strong>Kortenberg</strong></a><a class="carte-etiquette carte-lieu carte-lien" href="#villers" data-carte-lien="villers" style="right:73.2%;top:81.4%"><strong>Villers</strong></a><a class="carte-etiquette carte-lieu carte-lien" href="#thorembais" data-carte-lien="thorembais" style="right:38.0%;top:72.8%"><strong>Thorembais</strong></a><a class="carte-etiquette carte-lieu carte-lien" href="#gembloux" data-carte-lien="gembloux" style="left:56.6%;top:87.0%"><strong>Gembloux</strong></a>
+          <p class="carte-etiquette carte-echelle-texte" style="left:84.5%;top:8.6%" aria-hidden="true">10 km</p>
+        </div>
+        <figcaption class="carte-note">Carte schématique : positions des communes, échelle approximative.</figcaption>
+      </figure>
+    </div>
+    <ol class="rc-chantiers">
+      <li class="chapitre" id="kortenberg" data-chantier="kortenberg">
+        <figure class="media chapitre-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:57% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/kortenberg-mobile-640.webp 640w, /assets/images/kortenberg-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/kortenberg-1600.webp" srcset="/assets/images/kortenberg-1024.webp 1024w, /assets/images/kortenberg-1168.webp 1168w, /assets/images/kortenberg-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
-    </div>
-    <div>
-      <p class="surtitre" data-anime>Chantier · 1/4</p>
-      <h2 class="chapitre-lieu" data-anime="lettres">Kortenberg</h2>
-      <p class="chapitre-type" data-anime>Rénovation complète</p>
-      <p class="visuellement-cache">Couches du chantier</p>
-      <ul class="chapitre-couches" data-anime="cascade"><li>Gros œuvre</li><li>Toiture</li><li>Isolation</li><li>Chauffage et sanitaires</li><li>Parachèvement</li></ul>
-    </div>
-  </div>
-</section><section class="chapitre" id="villers">
-  <div class="conteneur chapitre-grille">
-    <div class="chapitre-media-bloc">
-      <figure class="media chapitre-media chapitre-media--moyen" data-anime="rideau" style="--cadrage:50% 48%">
+        <div class="chapitre-texte">
+          <p class="surtitre">Chantier · 1/4</p>
+          <h2 class="chapitre-lieu" data-anime="lettres">Kortenberg</h2>
+          <p class="chapitre-type">Rénovation complète</p>
+          <p class="visuellement-cache">Couches du chantier</p>
+          <ul class="chapitre-couches"><li>Gros œuvre</li><li>Toiture</li><li>Isolation</li><li>Chauffage et sanitaires</li><li>Parachèvement</li></ul>
+        </div>
+      </li><li class="chapitre" id="villers" data-chantier="villers">
+        <figure class="media chapitre-media chapitre-media--moyen" data-anime="rideau" style="--cadrage:50% 48%">
   <picture>
-    <img src="/assets/images/villers-1600.webp" srcset="/assets/images/villers-1024.webp 1024w, /assets/images/villers-1168.webp 1168w, /assets/images/villers-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" alt="Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/villers-1600.webp" srcset="/assets/images/villers-1024.webp 1024w, /assets/images/villers-1168.webp 1168w, /assets/images/villers-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-    </div>
-    <div>
-      <p class="surtitre" data-anime>Chantier · 2/4</p>
-      <h2 class="chapitre-lieu" data-anime="lettres">Villers</h2>
-      <p class="chapitre-type" data-anime>Nouvelle construction</p>
-      <p class="visuellement-cache">Couches du chantier</p>
-      <ul class="chapitre-couches" data-anime="cascade"><li>Gros œuvre</li><li>Toiture</li></ul>
-    </div>
-  </div>
-</section><section class="chapitre" id="thorembais">
-  <div class="conteneur chapitre-grille">
-    <div class="chapitre-media-bloc">
-      <div class="thorembais-duo">
-            <figure class="media chapitre-media chapitre-media--portrait" data-anime="rideau" style="--cadrage:55% 45%;aspect-ratio:3 / 4">
+        <div class="chapitre-texte">
+          <p class="surtitre">Chantier · 2/4</p>
+          <h2 class="chapitre-lieu" data-anime="lettres">Villers</h2>
+          <p class="chapitre-type">Nouvelle construction</p>
+          <p class="visuellement-cache">Couches du chantier</p>
+          <ul class="chapitre-couches"><li>Gros œuvre</li><li>Toiture</li></ul>
+        </div>
+      </li><li class="chapitre" id="thorembais" data-chantier="thorembais">
+        <div class="thorembais-duo">
+              <figure class="thorembais-trace" data-effet="boucles" data-visuel><svg class="boucles" viewBox="0 0 240 160" role="img" aria-label="Boucles du chauffage par le sol, posées avant la chape."><path pathLength="1" d="M20 140 V30 H220 V50 H40 V70 H220 V90 H40 V110 H220 V130 H40 V140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption class="legende">Boucles du chauffage par le sol, posées avant la chape.</figcaption></figure>
+              <figure class="media chapitre-media chapitre-media--portrait" data-anime="rideau" style="--cadrage:55% 45%;aspect-ratio:3 / 4">
   <picture>
-    <img src="/assets/images/thorembais-640.webp" srcset="/assets/images/thorembais-640.webp 640w" sizes="(max-width: 760px) 45vw, 22vw" alt="Tuyaux de chauffage par le sol posés en boucles et ballon d&#39;eau chaude dans une pièce en travaux" width="640" height="853" loading="lazy" decoding="async">
+    <img src="/assets/images/thorembais-640.webp" srcset="/assets/images/thorembais-640.webp 640w" sizes="(max-width: 760px) 40vw, 200px" alt="Tuyaux de chauffage par le sol posés en boucles et ballon d&#39;eau chaude dans une pièce en travaux" width="640" height="853" loading="lazy" decoding="async">
   </picture>
 </figure>
-            <figure class="thorembais-schema" data-visuel><svg class="boucles" viewBox="0 0 240 160" role="img" aria-label="Boucles du chauffage par le sol, posées avant la chape." data-fx="trace"><path d="M20 140 V30 H220 V50 H40 V70 H220 V90 H40 V110 H220 V130 H40 V140" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption class="legende">Boucles du chauffage par le sol, posées avant la chape.</figcaption></figure>
-          </div>
-    </div>
-    <div>
-      <p class="surtitre" data-anime>Chantier · 3/4</p>
-      <h2 class="chapitre-lieu" data-anime="lettres">Thorembais</h2>
-      <p class="chapitre-type" data-anime>Chauffage et sanitaires</p>
-      <p class="visuellement-cache">Couches du chantier</p>
-      <ul class="chapitre-couches" data-anime="cascade"><li>Chauffage et sanitaires</li></ul>
-    </div>
-  </div>
-</section><section class="chapitre" id="gembloux">
-  <div class="conteneur chapitre-grille">
-    <div class="chapitre-media-bloc">
-      <figure class="media chapitre-media chapitre-media--moyen" data-anime="rideau" style="--cadrage:52% 40%">
+            </div>
+        <div class="chapitre-texte">
+          <p class="surtitre">Chantier · 3/4</p>
+          <h2 class="chapitre-lieu" data-anime="lettres">Thorembais</h2>
+          <p class="chapitre-type">Chauffage et sanitaires</p>
+          <p class="visuellement-cache">Couches du chantier</p>
+          <ul class="chapitre-couches"><li>Chauffage et sanitaires</li></ul>
+        </div>
+      </li><li class="chapitre" id="gembloux" data-chantier="gembloux">
+        <figure class="media chapitre-media chapitre-media--moyen" data-anime="rideau" style="--cadrage:52% 40%">
   <picture>
-    <img src="/assets/images/gembloux-1600.webp" srcset="/assets/images/gembloux-1024.webp 1024w, /assets/images/gembloux-1168.webp 1168w, /assets/images/gembloux-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" alt="Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/gembloux-1600.webp" srcset="/assets/images/gembloux-1024.webp 1024w, /assets/images/gembloux-1168.webp 1168w, /assets/images/gembloux-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-    </div>
-    <div>
-      <p class="surtitre" data-anime>Chantier · 4/4</p>
-      <h2 class="chapitre-lieu" data-anime="lettres">Gembloux</h2>
-      <p class="chapitre-type" data-anime>Isolation et toiture</p>
-      <p class="visuellement-cache">Couches du chantier</p>
-      <ul class="chapitre-couches" data-anime="cascade"><li>Toiture</li><li>Isolation</li></ul>
-    </div>
+        <div class="chapitre-texte">
+          <p class="surtitre">Chantier · 4/4</p>
+          <h2 class="chapitre-lieu" data-anime="lettres">Gembloux</h2>
+          <p class="chapitre-type">Isolation et toiture</p>
+          <p class="visuellement-cache">Couches du chantier</p>
+          <ul class="chapitre-couches"><li>Toiture</li><li>Isolation</li></ul>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="section fond-blanc photos" id="photos">
   <div class="conteneur">
     <div class="section-tete">
       <h2 class="titre " data-anime="lignes"><span class="t-fin">Sur nos</span> <span class="t-gras">chantiers</span></h2>
-      <p data-anime>Touchez une photo pour l&#39;agrandir. Chaque photo a son propre lien.</p>
+      <p data-anime>Les autres photos prises sur nos chantiers. Touchez une photo pour l&#39;agrandir ; chaque photo a son propre lien.</p>
     </div>
     <ul class="galerie-chantiers">
       <li id="photo-bois-solaire">
         <a href="#photo-bois-solaire" data-photo data-sans-transition data-grande="/assets/images/bois-solaire-1280.webp" data-alt="Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche" data-titre="Volume en bardage bois et panneaux solaires" aria-label="Agrandir la photo : Volume en bardage bois et panneaux solaires">
           <figure class="media " data-anime="rideau" style="--cadrage:50% 46%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/bois-solaire-mobile-640.webp 640w, /assets/images/bois-solaire-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 25vw">
-    <img src="/assets/images/bois-solaire-1280.webp" srcset="/assets/images/bois-solaire-640.webp 640w, /assets/images/bois-solaire-1280.webp 1280w, /assets/images/bois-solaire-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1280" height="1280" loading="lazy" decoding="async">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/bois-solaire-mobile-640.webp 640w, /assets/images/bois-solaire-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 30vw">
+    <img src="/assets/images/bois-solaire-1280.webp" srcset="/assets/images/bois-solaire-640.webp 640w, /assets/images/bois-solaire-1280.webp 1280w, /assets/images/bois-solaire-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 30vw" alt="" width="1280" height="1280" loading="lazy" decoding="async">
   </picture>
 </figure>
           <p>Volume en bardage bois et panneaux solaires</p>
@@ -227,7 +215,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="#photo-facade-blanche" data-photo data-sans-transition data-grande="/assets/images/facade-blanche-800.webp" data-alt="Façade blanche contemporaine avec balcon, vue en contre-plongée" data-titre="Façade blanche et balcon" aria-label="Agrandir la photo : Façade blanche et balcon">
           <figure class="media " data-anime="rideau" style="--cadrage:50% 40%">
   <picture>
-    <img src="/assets/images/facade-blanche-800.webp" srcset="/assets/images/facade-blanche-640.webp 640w, /assets/images/facade-blanche-800.webp 800w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="800" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/facade-blanche-800.webp" srcset="/assets/images/facade-blanche-640.webp 640w, /assets/images/facade-blanche-800.webp 800w" sizes="(max-width: 760px) 50vw, 30vw" alt="" width="800" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
           <p>Façade blanche et balcon</p>
@@ -236,53 +224,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="#photo-coursive" data-photo data-sans-transition data-grande="/assets/images/coursive-800.webp" data-alt="Coursive en bois le long d&#39;une façade vitrée, garde-corps métallique" data-titre="Coursive en bois le long d&#39;une façade vitrée" aria-label="Agrandir la photo : Coursive en bois le long d&#39;une façade vitrée">
           <figure class="media " data-anime="rideau" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/coursive-800.webp" srcset="/assets/images/coursive-640.webp 640w, /assets/images/coursive-800.webp 800w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="800" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/coursive-800.webp" srcset="/assets/images/coursive-640.webp 640w, /assets/images/coursive-800.webp 800w" sizes="(max-width: 760px) 50vw, 30vw" alt="" width="800" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure>
           <p>Coursive en bois le long d&#39;une façade vitrée</p>
-        </a>
-      </li><li id="photo-kortenberg-photo">
-        <a href="#photo-kortenberg-photo" data-photo data-sans-transition data-grande="/assets/images/kortenberg-1600.webp" data-alt="Villa blanche à colombages et toit de tuiles rouges, vue depuis la pelouse du jardin" data-titre="Kortenberg, rénovation complète" aria-label="Agrandir la photo : Kortenberg, rénovation complète">
-          <figure class="media " data-anime="rideau" style="--cadrage:57% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/kortenberg-mobile-640.webp 640w, /assets/images/kortenberg-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 25vw">
-    <img src="/assets/images/kortenberg-1600.webp" srcset="/assets/images/kortenberg-1024.webp 1024w, /assets/images/kortenberg-1168.webp 1168w, /assets/images/kortenberg-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <p>Kortenberg, rénovation complète</p>
-        </a>
-      </li><li id="photo-villers-photo">
-        <a href="#photo-villers-photo" data-photo data-sans-transition data-grande="/assets/images/villers-1600.webp" data-alt="Façade et toiture en bardage de bois rouge, fenêtres de toit, échafaudage encore en place" data-titre="Villers, nouvelle construction" aria-label="Agrandir la photo : Villers, nouvelle construction">
-          <figure class="media " data-anime="rideau" style="--cadrage:50% 48%">
-  <picture>
-    <img src="/assets/images/villers-1600.webp" srcset="/assets/images/villers-1024.webp 1024w, /assets/images/villers-1168.webp 1168w, /assets/images/villers-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1200" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <p>Villers, nouvelle construction</p>
-        </a>
-      </li><li id="photo-gembloux-photo">
-        <a href="#photo-gembloux-photo" data-photo data-sans-transition data-grande="/assets/images/gembloux-1600.webp" data-alt="Charpente neuve en bois clair vue de dessous, poutre en acier et pilier en béton" data-titre="Gembloux, isolation et toiture" aria-label="Agrandir la photo : Gembloux, isolation et toiture">
-          <figure class="media " data-anime="rideau" style="--cadrage:52% 40%">
-  <picture>
-    <img src="/assets/images/gembloux-1600.webp" srcset="/assets/images/gembloux-1024.webp 1024w, /assets/images/gembloux-1168.webp 1168w, /assets/images/gembloux-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1200" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <p>Gembloux, isolation et toiture</p>
-        </a>
-      </li><li id="photo-thorembais-photo">
-        <a href="#photo-thorembais-photo" data-photo data-sans-transition data-grande="/assets/images/thorembais-640.webp" data-alt="Tuyaux de chauffage par le sol posés en boucles et ballon d&#39;eau chaude dans une pièce en travaux" data-titre="Thorembais, chauffage et sanitaires" aria-label="Agrandir la photo : Thorembais, chauffage et sanitaires">
-          <figure class="media " data-anime="rideau" style="--cadrage:55% 45%">
-  <picture>
-    <img src="/assets/images/thorembais-640.webp" srcset="/assets/images/thorembais-640.webp 640w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="640" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <p>Thorembais, chauffage et sanitaires</p>
         </a>
       </li>
     </ul>
   </div>
 </section>
 <div class="visionneuse" data-visionneuse data-recouvrement role="dialog" aria-modal="true" aria-label="Visionneuse de photos" hidden>
-  <div class="visionneuse-scene"><img src="/assets/images/kortenberg-1600.webp" alt=""></div>
+  <div class="visionneuse-scene"><img src="/assets/images/bois-solaire-1280.webp" alt=""></div>
   <div class="visionneuse-barre">
     <p data-visionneuse-titre></p>
     <div class="visionneuse-boutons">
@@ -333,7 +285,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+32476247158">Appeler</a>
-  <a class="bouton bouton--contour" href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a>
   <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
 </div>
 </body>

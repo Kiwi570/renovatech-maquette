@@ -2,7 +2,7 @@
   "nom": "Renovatech",
   "adresse": "https://renovatech-maquette.vercel.app",
   "siteActuel": "www.renovatech.be",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "realisations", "savoir-faire", "entreprise", "contact"],
   "actionEntete": { "page": "contact", "ancre": "devis" },

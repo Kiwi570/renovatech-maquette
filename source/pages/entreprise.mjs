@@ -47,9 +47,16 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="section fond-foret" id="architecte">
+<section class="section fond-foret" id="architectes">
   <div class="conteneur bloc-grille">
-    <div>${titre(c, 2, 'entreprise.architecteTitreFin', 'entreprise.architecteTitreGras', { classe: 'titre--clair' })}</div>
+    <div>
+      ${titre(c, 2, 'entreprise.architecteTitreFin', 'entreprise.architecteTitreGras', { classe: 'titre--clair' })}
+      <div class="architectes-appel" data-anime>
+        <h3>${c.t('entreprise.architectesTitre')}</h3>
+        <p>${c.t('entreprise.architectesTexte')}</p>
+        <p><a class="bouton bouton--pousse" href="${c.url('contact', 'devis', 'profil=architecte')}" data-libelle="${c.libelle('contact')}">${c.t('entreprise.architectesAction')}</a></p>
+      </div>
+    </div>
     <ol class="etapes-archi" data-anime="cascade">
       <li>${c.t('entreprise.etape1')}</li>
       <li>${c.t('entreprise.etape2')}</li>

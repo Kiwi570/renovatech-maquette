@@ -123,7 +123,6 @@ function barre(c) {
   const a = c.site.actionEntete;
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  <a class="bouton bouton--contour" href="${c.site.contact.whatsapp}" target="_blank" rel="noopener" aria-label="${c.s('commun.whatsapp')}, ${c.s('commun.nouvelOnglet')}">${c.t('commun.whatsapp')}</a>
   ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : ''}
 </div>`;
 }

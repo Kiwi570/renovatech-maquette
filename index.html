@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F3F0E8">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -123,28 +123,39 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </p>
       <p class="ouv-info ouv-entree" data-info-cle><span>Téléphone et WhatsApp</span> <a href="tel:+32476247158">+32 476 24 71 58</a></p>
     </div>
-    <div class="ouv-maison" data-effet="maison-ouverture">
-      <svg class="ouv-traces" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-superpose>
-        <path class="trace trace--1" d="M2 0 L33 32 L33 114 L-24 100 L-24 31 Z"/>
-        <path class="trace trace--2" d="M18 0 L57 32 L57 109 L-16 100 L-16 31 Z"/>
-        <path class="trace trace--3" d="M35 0 L80 32 L80 104 L-8 100 L-8 31 Z"/>
-      </svg>
+    <div class="ouv-maison" data-effet="maison-ouverture" data-grille="manipuler" data-souris>
+      <svg class="ouv-traces" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-superpose >
+  <path class="trace trace--1" d="M2 0 L33 32 L33 114 L-24 100 L-24 31 Z"/>
+  <path class="trace trace--2" d="M18 0 L57 32 L57 109 L-16 100 L-16 31 Z"/>
+  <path class="trace trace--3" d="M35 0 L80 32 L80 104 L-8 100 L-8 31 Z"/>
+</svg>
       <div class="ouv-cadre" data-iris-centre>
         <figure class="media ouv-media" style="--cadrage:50% 46%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/bois-solaire-mobile-640.webp 640w, /assets/images/bois-solaire-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
-    <img src="/assets/images/bois-solaire-1280.webp" srcset="/assets/images/bois-solaire-640.webp 640w, /assets/images/bois-solaire-1280.webp 1280w, /assets/images/bois-solaire-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 46vw" alt="Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="async">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/bois-solaire-mobile-640.webp 640w, /assets/images/bois-solaire-mobile-1080.webp 1080w" sizes="(max-width: 760px) 70vw, 46vw">
+    <img src="/assets/images/bois-solaire-1280.webp" srcset="/assets/images/bois-solaire-640.webp 640w, /assets/images/bois-solaire-1280.webp 1280w, /assets/images/bois-solaire-1920.webp 1920w" sizes="(max-width: 760px) 70vw, 46vw" alt="Volume en bardage bois et panneaux solaires sur un socle en pierre, posé contre une maison blanche" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
       </div>
+      <p class="ouv-aide" aria-hidden="true"><span class="aide-souris">Bougez la souris : la maison se tourne vers vous</span><span class="aide-doigt">Faites glisser la maison du doigt</span></p>
     </div>
   </div>
 </section>
 <section class="section chantiers" id="chantiers">
   <div class="conteneur">
-    <div class="section-tete">
-      <p class="surtitre" data-anime>Nos réalisations</p>
-      <h2 class="titre " data-anime="lignes"><span class="t-fin">Quatre chantiers,</span> <span class="t-gras">de la façade à la charpente</span></h2>
-      <p class="section-texte" data-anime>Rénovation complète, nouvelle construction, chauffage, isolation et toiture : quatre réalisations, de Kortenberg à Gembloux.</p>
+    <div class="chantiers-tete">
+      <div class="section-tete">
+        <p class="surtitre" data-anime>Nos réalisations</p>
+        <h2 class="titre " data-anime="lignes"><span class="t-fin">Quatre chantiers,</span> <span class="t-gras">de la façade à la charpente</span></h2>
+        <p class="section-texte" data-anime>Rénovation complète, nouvelle construction, chauffage, isolation et toiture : quatre réalisations, de Kortenberg à Gembloux.</p>
+      </div>
+      <a class="badge-tv" href="https://www.rtbf.be/article/transformation-d-une-maison-mitoyenne-un-rez-de-chaussee-design-et-familial-11473960" target="_blank" rel="noopener" data-anime>
+        <figure class="media badge-tv-media" style="--cadrage:50% 50%;aspect-ratio:431 / 313">
+  <picture>
+    <img src="/assets/images/brique-ventre-640.webp" srcset="/assets/images/brique-ventre-640.webp 640w" sizes="120px" alt="" width="640" height="465" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="badge-tv-texte"><strong>Vu dans « Une Brique dans le Ventre »</strong><span>Deux projets de Renovatech ont été sélectionnés pour l&#39;émission de la RTBF consacrée à la rénovation.</span><span class="lien-fleche">L&#39;article de la RTBF<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></span></span>
+      </a>
     </div>
     <div class="chantiers-grille">
       <article class="chantier chantier--grand" data-fx="vitesse" data-fx-force="2">
@@ -180,18 +191,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/realisations#gembloux" class="lien-fleche" data-libelle="Réalisations">Voir le chantier<span class="visuellement-cache"> : Gembloux</span></a>
     </div>
   </article>
-      <article class="chantier chantier--petit" data-fx="vitesse" data-fx-force="2">
-    <figure class="media chantier-media" data-anime="rideau" style="--cadrage:55% 45%">
+      <article class="chantier chantier--thorembais" data-fx="vitesse" data-fx-force="2">
+        <figure class="thorembais-trace" data-effet="boucles" data-visuel>
+          <svg class="boucles" viewBox="0 0 240 160" role="img" aria-label="Boucles du chauffage par le sol, posées avant la chape."><path pathLength="1" d="M20 140 V30 H220 V50 H40 V70 H220 V90 H40 V110 H220 V130 H40 V140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </figure>
+        <figure class="media chantier-media thorembais-vignette" style="--cadrage:55% 45%">
   <picture>
-    <img src="/assets/images/thorembais-640.webp" srcset="/assets/images/thorembais-640.webp 640w" sizes="(max-width: 760px) 40vw, 18vw" alt="Tuyaux de chauffage par le sol posés en boucles et ballon d&#39;eau chaude dans une pièce en travaux" width="640" height="853" loading="lazy" decoding="async">
+    <img src="/assets/images/thorembais-640.webp" srcset="/assets/images/thorembais-640.webp 640w" sizes="(max-width: 760px) 30vw, 120px" alt="Tuyaux de chauffage par le sol posés en boucles et ballon d&#39;eau chaude dans une pièce en travaux" width="640" height="853" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <svg class="boucles" viewBox="0 0 240 160" aria-hidden="true" data-fx="trace"><path d="M20 140 V30 H220 V50 H40 V70 H220 V90 H40 V110 H220 V130 H40 V140" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="chantier-texte">
-      <h3><span class="chantier-lieu">Thorembais</span> <span class="chantier-type">Chauffage et sanitaires</span></h3>
-      <a href="/realisations#thorembais" class="lien-fleche" data-libelle="Réalisations">Voir le chantier<span class="visuellement-cache"> : Thorembais</span></a>
-    </div>
-  </article>
+        <div class="chantier-texte">
+          <h3><span class="chantier-lieu">Thorembais</span> <span class="chantier-type">Chauffage et sanitaires</span></h3>
+          <a href="/realisations#thorembais" class="lien-fleche" data-libelle="Réalisations">Voir le chantier<span class="visuellement-cache"> : Thorembais</span></a>
+        </div>
+      </article>
     </div>
     <p class="section-suite" data-anime><a href="/realisations" class="bouton bouton--contour" data-libelle="Réalisations">Toutes nos réalisations</a></p>
   </div>
@@ -203,99 +216,53 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p class="surtitre" data-anime>Notre métier</p>
         <h2 class="titre " data-anime="lignes"><span class="t-fin">Le chantier,</span> <span class="t-gras">couche par couche</span></h2>
         <p class="couches-intro masque-ecran-bas" data-anime>Une entreprise générale prend votre chantier en main du gros œuvre au parachèvement, ou seulement pour les postes que vous lui confiez.</p>
-        <ol class="couches-etapes" aria-label="Les cinq couches d&#39;un chantier">
-          <li data-etape="gros-oeuvre"><span class="etape-num" aria-hidden="true">1</span>Gros œuvre</li><li data-etape="toiture"><span class="etape-num" aria-hidden="true">2</span>Toiture</li><li data-etape="isolation"><span class="etape-num" aria-hidden="true">3</span>Isolation</li><li data-etape="techniques"><span class="etape-num" aria-hidden="true">4</span>Chauffage et sanitaires</li><li data-etape="parachevement"><span class="etape-num" aria-hidden="true">5</span>Parachèvement</li>
-        </ol>
-        <p class="couches-lien masque-ecran-bas"><a href="/savoir-faire" class="lien-fleche" data-libelle="Savoir-faire">Notre savoir-faire en détail</a></p>
       </div>
-      <div class="couches-schema"><svg class="schema " viewBox="0 0 400 420" role="img" aria-label="Les cinq couches d&#39;un chantier">
-  <path class="schema-sol" d="M10 392 H390" />
-  <g data-couche="gros-oeuvre" class="schema-couche"><path class="schema-plein" d="M70 392 V190 H330 V392 Z M96 392 V214 H304 V392 Z" fill-rule="evenodd"/><path class="schema-trait" d="M40 392 V408 H360 V392 M70 252 H96 M304 252 H330 M70 322 H96 M304 322 H330"/></g>
-  <g data-couche="toiture" class="schema-couche"><path class="schema-plein" d="M200 40 L360 190 L330 190 L200 70 L70 190 L40 190 Z"/><path class="schema-trait" d="M200 70 V190 M120 145 H280"/></g>
-  <g data-couche="isolation" class="schema-couche"><path class="schema-plein schema-plein--doux" d="M96 214 H110 V392 H96 Z M290 214 H304 V392 H290 Z M200 84 L290 168 L276 168 L200 98 L124 168 L110 168 Z"/></g>
-  <g data-couche="techniques" class="schema-couche"><path class="schema-trait schema-trait--fort" d="M128 376 C 150 362, 180 390, 200 376 S 250 362, 272 376 M128 366 C 150 352, 180 380, 200 366 S 250 352, 272 366 M262 300 V236 M262 300 H240 M150 300 V250"/><circle class="schema-plein" cx="262" cy="226" r="10"/></g>
-  <g data-couche="parachevement" class="schema-couche"><path class="schema-plein schema-plein--clair" d="M128 236 H178 V296 H128 Z M222 236 H272 V296 H222 Z M178 392 V320 H222 V392 Z"/></g>
-</svg></div>
-      <ol class="couches-photos">
-        <li class="couche-carte" data-couche-carte="gros-oeuvre" style="--i:0">
-          <figure class="media couche-media" data-grok style="--cadrage:50% 50%">
+      <div class="eclatee" data-effet="eclatee" data-grille="scene" aria-hidden="true">
+        <svg class="eclatee-traces" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-superpose >
+  <path class="trace trace--1" d="M2 0 L33 32 L33 114 L-24 100 L-24 31 Z"/>
+  <path class="trace trace--2" d="M18 0 L57 32 L57 109 L-16 100 L-16 31 Z"/>
+  <path class="trace trace--3" d="M35 0 L80 32 L80 104 L-8 100 L-8 31 Z"/>
+</svg>
+      </div>
+      <ol class="couches-liste" aria-label="Les cinq couches d&#39;un chantier">
+        <li class="couche" data-couche-id="gros-oeuvre" style="--i:0">
+          <figure class="media plaque" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/couche-gros-oeuvre-1600.webp" srcset="/assets/images/grok/couche-gros-oeuvre-1024.webp 1024w, /assets/images/grok/couche-gros-oeuvre-1168.webp 1168w, /assets/images/grok/couche-gros-oeuvre-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 28vw" alt="Mur de briques rouges monté rang par rang sur une semelle en béton" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/couche-gros-oeuvre-1600.webp" srcset="/assets/images/grok/couche-gros-oeuvre-1024.webp 1024w, /assets/images/grok/couche-gros-oeuvre-1168.webp 1168w, /assets/images/grok/couche-gros-oeuvre-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Mur de briques rouges monté rang par rang sur une semelle en béton" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="couche-texte"><h3><span class="etape-num" aria-hidden="true">1</span> Gros œuvre</h3><p>Fondations, maçonnerie et structure : la base de toute rénovation, extension ou construction.</p></div>
-        </li><li class="couche-carte" data-couche-carte="toiture" style="--i:1">
-          <figure class="media couche-media" data-grok style="--cadrage:50% 50%">
+        </li><li class="couche" data-couche-id="toiture" style="--i:1">
+          <figure class="media plaque" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/couche-toiture-1600.webp" srcset="/assets/images/grok/couche-toiture-1024.webp 1024w, /assets/images/grok/couche-toiture-1168.webp 1168w, /assets/images/grok/couche-toiture-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 28vw" alt="Ardoises naturelles posées en rangs sur les lattes d&#39;une toiture en pente" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/couche-toiture-1600.webp" srcset="/assets/images/grok/couche-toiture-1024.webp 1024w, /assets/images/grok/couche-toiture-1168.webp 1168w, /assets/images/grok/couche-toiture-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Ardoises naturelles posées en rangs sur les lattes d&#39;une toiture en pente" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="couche-texte"><h3><span class="etape-num" aria-hidden="true">2</span> Toiture</h3><p>Charpente et couverture : un toit sain et étanche, qui protège tout le reste.</p></div>
-        </li><li class="couche-carte" data-couche-carte="isolation" style="--i:2">
-          <figure class="media couche-media" data-grok style="--cadrage:50% 50%">
+        </li><li class="couche" data-couche-id="isolation" style="--i:2">
+          <figure class="media plaque" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/couche-isolation-1600.webp" srcset="/assets/images/grok/couche-isolation-1024.webp 1024w, /assets/images/grok/couche-isolation-1168.webp 1168w, /assets/images/grok/couche-isolation-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 28vw" alt="Panneaux isolants en fibre de bois serrés entre les chevrons d&#39;un comble" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/couche-isolation-1600.webp" srcset="/assets/images/grok/couche-isolation-1024.webp 1024w, /assets/images/grok/couche-isolation-1168.webp 1168w, /assets/images/grok/couche-isolation-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Panneaux isolants en fibre de bois serrés entre les chevrons d&#39;un comble" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="couche-texte"><h3><span class="etape-num" aria-hidden="true">3</span> Isolation</h3><p>Toiture, murs et sols isolés, dans le respect des exigences de performance énergétique des bâtiments.</p></div>
-        </li><li class="couche-carte" data-couche-carte="techniques" style="--i:3">
-          <figure class="media couche-media" data-grok style="--cadrage:50% 50%">
+        </li><li class="couche" data-couche-id="techniques" style="--i:3">
+          <figure class="media plaque" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/couche-techniques-1600.webp" srcset="/assets/images/grok/couche-techniques-1024.webp 1024w, /assets/images/grok/couche-techniques-1168.webp 1168w, /assets/images/grok/couche-techniques-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 28vw" alt="Boucles de chauffage par le sol et collecteur dans une pièce technique" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/couche-techniques-1600.webp" srcset="/assets/images/grok/couche-techniques-1024.webp 1024w, /assets/images/grok/couche-techniques-1168.webp 1168w, /assets/images/grok/couche-techniques-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Boucles de chauffage par le sol et collecteur dans une pièce technique" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="couche-texte"><h3><span class="etape-num" aria-hidden="true">4</span> Chauffage et sanitaires</h3><p>Chauffage, eau chaude et salles d&#39;eau, posés avant les finitions.</p></div>
-        </li><li class="couche-carte" data-couche-carte="parachevement" style="--i:4">
-          <figure class="media couche-media" data-grok style="--cadrage:50% 50%">
+        </li><li class="couche" data-couche-id="parachevement" style="--i:4">
+          <figure class="media plaque" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/couche-parachevement-1600.webp" srcset="/assets/images/grok/couche-parachevement-1024.webp 1024w, /assets/images/grok/couche-parachevement-1168.webp 1168w, /assets/images/grok/couche-parachevement-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 28vw" alt="Pièce terminée : murs enduits à la chaux, parquet de chêne et grande fenêtre" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/couche-parachevement-1600.webp" srcset="/assets/images/grok/couche-parachevement-1024.webp 1024w, /assets/images/grok/couche-parachevement-1168.webp 1168w, /assets/images/grok/couche-parachevement-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Pièce terminée : murs enduits à la chaux, parquet de chêne et grande fenêtre" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="couche-texte"><h3><span class="etape-num" aria-hidden="true">5</span> Parachèvement</h3><p>Enduits, sols et menuiseries intérieures : les finitions qui rendent la maison habitable.</p></div>
         </li>
       </ol>
-    </div>
-  </div>
-</section>
-<section class="section architecte fond-foret" id="architecte">
-  <div class="conteneur architecte-grille">
-    <div class="architecte-texte">
-      <p class="surtitre" data-anime>Notre façon de travailler</p>
-      <h2 class="titre titre--clair" data-anime="lignes"><span class="t-fin">Avec</span> <span class="t-gras">votre architecte</span></h2>
-      <p data-anime>Vous choisissez votre architecte, il dessine le projet. Renovatech le réalise en suivant ses plans, en mission complète ou partielle.</p>
-      <blockquote class="citation" data-anime><p>« Votre partenaire de confiance pour réaliser vos projets de rénovation avec votre architecte. »</p><footer>Renovatech</footer></blockquote>
-    </div>
-    <figure class="media architecte-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/grok/architecte-1600.webp" srcset="/assets/images/grok/architecte-1024.webp 1024w, /assets/images/grok/architecte-1168.webp 1168w, /assets/images/grok/architecte-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 44vw" alt="Niveau laser projetant une ligne verte sur un mur fraîchement enduit, plans roulés sur un tréteau" width="1600" height="1067" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
-  </div>
-  <div class="conteneur trio">
-    <svg class="trio-ligne" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M40 20 H960" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-    <ol class="trio-liste" data-anime="cascade">
-      <li><span class="trio-point" aria-hidden="true"></span><h3>Vous</h3><p>Votre projet, vos envies, votre budget.</p></li>
-      <li><span class="trio-point" aria-hidden="true"></span><h3>Votre architecte</h3><p>La conception et les plans.</p></li>
-      <li><span class="trio-point trio-point--nous" aria-hidden="true"></span><h3>Renovatech</h3><p>La réalisation, du gros œuvre au parachèvement.</p></li>
-    </ol>
-    <p class="trio-suite" data-anime><a href="/entreprise" class="lien-fleche lien-fleche--clair" data-libelle="L&#39;entreprise">Découvrir l&#39;entreprise</a></p>
-  </div>
-</section>
-<section class="section media-tv" id="television">
-  <div class="mots-geants" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
-    <p data-fx-rangee data-texte="Rénovation · Extension · Nouvelle construction · Gros œuvre · Parachèvement · Rénovation · Extension · Nouvelle construction · Gros œuvre · Parachèvement ·"></p>
-  </div>
-  <div class="conteneur media-grille">
-    <figure class="media media-vignette" data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:431 / 313">
-  <picture>
-    <img src="/assets/images/brique-ventre-640.webp" srcset="/assets/images/brique-ventre-640.webp 640w" sizes="(max-width: 760px) 92vw, 431px" alt="Tournage de l&#39;émission Une Brique dans le Ventre dans un salon rénové, logo de l&#39;émission à droite" width="640" height="465" loading="lazy" decoding="async">
-  </picture>
-</figure>
-    <div>
-      <p class="surtitre" data-anime>À la télévision</p>
-      <h2 class="titre titre--moyen" data-anime="lignes"><span class="t-fin">Vu dans « Une Brique dans le Ventre »</span></h2>
-      <p data-anime>Deux projets de Renovatech ont été sélectionnés pour l&#39;émission de la RTBF consacrée à la rénovation.</p>
-      <p data-anime><a class="lien-fleche" href="https://www.rtbf.be/article/transformation-d-une-maison-mitoyenne-un-rez-de-chaussee-design-et-familial-11473960" target="_blank" rel="noopener">L&#39;article de la RTBF lié à notre dernier projet<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></p>
+      <p class="couches-lien masque-ecran-bas"><a href="/savoir-faire" class="lien-fleche" data-libelle="Savoir-faire">Notre savoir-faire en détail</a></p>
     </div>
   </div>
 </section>
@@ -306,7 +273,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 class="titre " data-anime="lignes"><span class="t-fin">Votre mission,</span> <span class="t-gras">complète ou partielle</span></h2>
       <p data-anime>Choisissez votre projet et les postes à nous confier : la demande de devis s&#39;ouvrira avec vos choix.</p>
     </div>
-    <form class="mission-outil" data-grille="manipuler retour" data-mission action="/contact#devis" method="get" data-anime>
+    <form class="mission-outil" data-grille="retour" data-mission action="/contact#devis" method="get" data-anime>
       <fieldset class="choix">
         <legend>Votre projet</legend>
         <div class="choix-rangee"><label class="pastille"><input type="radio" name="type" value="renovation" checked><span>Rénovation</span></label><label class="pastille"><input type="radio" name="type" value="extension"><span>Extension</span></label><label class="pastille"><input type="radio" name="type" value="construction"><span>Nouvelle construction</span></label></div>
@@ -331,6 +298,29 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </div>
       </div>
     </form>
+  </div>
+</section>
+<section class="section architecte fond-foret" id="architecte">
+  <div class="conteneur architecte-grille">
+    <div class="architecte-texte">
+      <p class="surtitre" data-anime>Notre façon de travailler</p>
+      <h2 class="titre titre--clair" data-anime="lignes"><span class="t-fin">Avec</span> <span class="t-gras">votre architecte</span></h2>
+      <p data-anime>Vous choisissez votre architecte, il dessine le projet. Renovatech le réalise en suivant ses plans, en mission complète ou partielle.</p>
+      <blockquote class="citation" data-anime><p>« Votre partenaire de confiance pour réaliser vos projets de rénovation avec votre architecte. »</p><footer>Renovatech</footer></blockquote>
+      <p class="trio-suite" data-anime><a href="/entreprise#architectes" class="lien-fleche lien-fleche--clair" data-libelle="L&#39;entreprise">Vous êtes architecte ? Travaillons ensemble</a></p>
+    </div>
+    <div class="trio" data-trio>
+      <div class="trio-maisons" data-effet="trio" data-visuel>
+        <button type="button" data-superpose class="trio-maison trio-maison--vous" data-trio-choix="0" aria-pressed="false"><span>Vous</span></button>
+        <button type="button" data-superpose class="trio-maison trio-maison--archi" data-trio-choix="1" aria-pressed="false"><span>Votre architecte</span></button>
+        <button type="button" data-superpose class="trio-maison trio-maison--nous" data-trio-choix="2" aria-pressed="true"><span>Renovatech</span></button>
+      </div>
+      <ol class="trio-liste">
+        <li data-trio-role="0"><h3>Vous</h3><p>Votre projet, vos envies, votre budget.</p></li>
+        <li data-trio-role="1"><h3>Votre architecte</h3><p>La conception et les plans.</p></li>
+        <li data-trio-role="2" class="actif"><h3>Renovatech</h3><p>La réalisation, du gros œuvre au parachèvement.</p></li>
+      </ol>
+    </div>
   </div>
 </section>
 <section class="appel" id="appel">
@@ -374,7 +364,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+32476247158">Appeler</a>
-  <a class="bouton bouton--contour" href="https://wa.me/32476247158" target="_blank" rel="noopener" aria-label="WhatsApp, s&#39;ouvre dans un nouvel onglet">WhatsApp</a>
   <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
 </div>
 </body>
